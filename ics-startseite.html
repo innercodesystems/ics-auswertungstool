@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="light only">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Inner Code Systems</title>
@@ -1009,7 +1010,11 @@ body.ics-home-header-fixed .ics-home-hero > .ics-topbar{
 </style><style id="ics-direction-home-style">#icsDirectionAnchor{font-size:12px!important;padding:8px 13px!important;background:#c5a15d!important;box-shadow:0 2px 8px #0002!important}</style>
 <script>try{document.documentElement.dataset.icsTheme=localStorage.getItem('ics-site-theme')||'light'}catch(e){document.documentElement.dataset.icsTheme='light'}</script>
 <style id="ics-theme-style">
-html[data-ics-theme="light"]{color-scheme:only light}
+html[data-ics-theme="light"]{color-scheme:only light!important;background:#fffdf8!important}
+html[data-ics-theme="light"] body{color-scheme:only light!important;background:#f7f2e8!important;color:#2a2926!important}
+html[data-ics-theme="light"] :is(.ics-topbar,.ics-home-hero,.ics-hero-copy){background:#fffdf8!important;color:#2a2926!important}
+html[data-ics-theme="light"] .ics-hero-copy :is(h1,h2,p){color:#2a2926}
+html[data-ics-theme="light"] .ics-header-name{color:#8b7350}
 #icsThemeToggle{position:fixed;left:14px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;border:1px solid #d4a03a;border-radius:30px;background:#fffdf8;color:#392d1c;padding:10px 15px;font:700 13px Arial,sans-serif;box-shadow:0 4px 18px #0003;cursor:pointer}
 html[data-ics-theme="dark"]{color-scheme:dark;--ics-bg:#191714;--ics-text:#f2e9da;--ics-black:#f2e9da;--ics-muted:#c4b8a5}
 html[data-ics-theme="dark"] body{background:#12110f;color:#f2e9da}
