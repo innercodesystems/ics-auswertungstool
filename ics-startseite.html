@@ -1009,6 +1009,7 @@ body.ics-home-header-fixed .ics-home-hero > .ics-topbar{
 </style><style id="ics-direction-home-style">#icsDirectionAnchor{font-size:12px!important;padding:8px 13px!important;background:#c5a15d!important;box-shadow:0 2px 8px #0002!important}</style>
 <script>try{document.documentElement.dataset.icsTheme=localStorage.getItem('ics-site-theme')||'light'}catch(e){document.documentElement.dataset.icsTheme='light'}</script>
 <style id="ics-theme-style">
+html[data-ics-theme="light"]{color-scheme:only light}
 #icsThemeToggle{position:fixed;left:14px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;border:1px solid #d4a03a;border-radius:30px;background:#fffdf8;color:#392d1c;padding:10px 15px;font:700 13px Arial,sans-serif;box-shadow:0 4px 18px #0003;cursor:pointer}
 html[data-ics-theme="dark"]{color-scheme:dark;--ics-bg:#191714;--ics-text:#f2e9da;--ics-black:#f2e9da;--ics-muted:#c4b8a5}
 html[data-ics-theme="dark"] body{background:#12110f;color:#f2e9da}
@@ -2253,6 +2254,6 @@ document.addEventListener("DOMContentLoaded", function(){
 <script src="ics-quicksearch.js?v=20261012-29" defer></script>
 <script src="./ics-richtungsmodul.js?v=5" defer></script>
 <button id="icsThemeToggle" type="button" aria-label="Farbschema wechseln" aria-pressed="false">🌙 Dunkel</button>
-<script>(function(){var b=document.getElementById('icsThemeToggle'),root=document.documentElement;function apply(v){root.dataset.icsTheme=v;b.textContent=v==='dark'?'☀️ Hell':'🌙 Dunkel';b.setAttribute('aria-pressed',String(v==='dark'));}apply(root.dataset.icsTheme==='dark'?'dark':'light');b.addEventListener('click',function(){var v=root.dataset.icsTheme==='dark'?'light':'dark';apply(v);try{localStorage.setItem('ics-site-theme',v)}catch(e){}})})();</script>
+<script>(function(){var b=document.getElementById('icsThemeToggle'),root=document.documentElement;function apply(v){root.dataset.icsTheme=v;root.style.colorScheme=v==='dark'?'dark':'only light';b.textContent=v==='dark'?'☀️ Hell':'🌙 Dunkel';b.setAttribute('aria-pressed',String(v==='dark'));}apply(root.dataset.icsTheme==='dark'?'dark':'light');b.addEventListener('click',function(){var v=root.dataset.icsTheme==='dark'?'light':'dark';apply(v);try{localStorage.setItem('ics-site-theme',v)}catch(e){}})})();</script>
 </body>
 </html>
