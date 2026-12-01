@@ -1,0 +1,111 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffdf8"><title>24 Momente für dich | ICS Adventskalender 2026</title><style>:root{--gold:#b9872e;--cream:#fffdf8;--ink:#29251f;--sage:#657d70}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif}header{text-align:center;padding:54px 20px 25px;background:radial-gradient(circle at 50% 0,#f5e7c8,transparent 70%)}.eyebrow{font-size:12px;letter-spacing:.24em;color:#84601f;font-weight:700}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(36px,7vw,64px);margin:15px auto 10px;line-height:1.08}header p{max-width:570px;margin:12px auto;line-height:1.65}.wrap{max-width:1050px;margin:auto;padding:16px 20px 60px}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:13px;margin-top:20px}.door{border:1px solid #e0c999;border-radius:16px;min-height:115px;background:linear-gradient(145deg,#fff9eb,#f1e3c6);cursor:pointer;box-shadow:0 4px 12px #513a1010;color:#694b1d;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:transform .15s,box-shadow .15s}.door:hover,.door:focus-visible{transform:translateY(-3px);box-shadow:0 7px 20px #513a1025;outline:2px solid #b9872e;outline-offset:2px}.door b{font-family:Georgia,serif;font-size:33px;font-weight:400}.door span{font-size:11px;letter-spacing:.06em}.door.opened{background:#e8efe9;border-color:#aabfb0;color:#3e6350}.note{text-align:center;font-size:13px;color:#71685b;margin:25px 0}.footer{text-align:center;border-top:1px solid #eadfcb;padding:28px 15px;font-size:13px;color:#776c5a}.footer a{color:#806020}footer{display:block;width:100%;text-align:center;margin:0 auto}footer a,footer small{display:inline-block;text-align:center}dialog{width:min(92vw,550px);border:1px solid #dbc08c;border-radius:20px;padding:0;box-shadow:0 20px 80px #1c180e45;background:#fffdf8;color:#29251f} .surprise{margin:20px 0;padding:18px;border:1px solid #e5d2aa;border-radius:15px;background:linear-gradient(135deg,#fff8e9,#f7edda);text-align:center}.surprise h3{font-family:Georgia,serif;font-weight:400;font-size:23px;margin:8px 0}.surprise p{line-height:1.6}.surprise button{border:1px solid #b9872e;border-radius:24px;background:#fffdf8;color:#654917;padding:11px 16px;margin:5px;cursor:pointer;font:inherit}.surprise button:focus-visible{outline:3px solid #9b742e}.surprise .result{margin-top:12px;font-weight:500;color:#4d624f;min-height:24px}.surprise .stars{font-size:26px;letter-spacing:8px}.surprise textarea{width:100%;min-height:70px;padding:10px;border-radius:9px;border:1px solid #cdb78e;background:white;font:inherit}.surprise .countdown{font-size:26px;font-variant-numeric:tabular-nums}.surprise .hint{font-size:12px;color:#756751}dialog::backdrop{background:#18140bc4}.modal{padding:34px 28px;text-align:center}.day{font-size:12px;letter-spacing:.2em;color:#986e25}.modal h2{font-size:34px;margin:12px 0}.modal p{line-height:1.75}.practice{background:#f8f0df;border-radius:12px;padding:17px;margin:20px 0;text-align:left;line-height:1.7}.close{float:right;border:0;background:transparent;font-size:25px;cursor:pointer;color:#6a5b45}.button{background:#9b742e;color:white;border:0;border-radius:100px;padding:13px 25px;cursor:pointer;font-weight:600}.button:focus-visible{outline:3px solid #29251f}#message{min-height:1.4em;color:#675b4b}@media(max-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.door{min-height:90px;border-radius:12px}.door b{font-size:27px}.door span{font-size:10px}}@media(max-width:360px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}</style></head><body><header><div class="eyebrow">INNER CODE SYSTEMS · EIN GESCHENK FÜR DICH</div><h1>24 Momente<br>für dich</h1><p>Dein kostenloser Achtsamkeits-Adventskalender<br>1.–24. Dezember 2026</p><p>Jeden Tag ein kleiner Impuls für mehr Ruhe, Vertrauen und Verbindung mit dir selbst.</p></header><main class="wrap"><div class="grid" id="calendar" aria-label="24 Adventskalender-Türchen"></div><p class="note">Jedes Türchen öffnet sich ab seinem Dezembertag. Bereits geöffnete Türchen bleiben zugänglich.</p><p class="note" id="message" role="status"></p></main><dialog id="dialog" aria-labelledby="modal-title"><div class="modal"><button class="close" id="close" aria-label="Schließen">×</button><div class="day" id="modal-day"></div><h2 id="modal-title"></h2><p id="modal-intro"></p><div class="practice" id="modal-practice"></div><p id="modal-question"></p><section class="surprise" id="surprise" aria-label="Deine Tagesüberraschung"></section><button class="button" id="done">Diesen Moment mitnehmen ♥</button></div></dialog><footer>Mit Liebe gestaltet von <strong>INNER CODE SYSTEMS</strong><br><a href="https://www.innercodesystems.com/" target="_blank" rel="noopener">www.innercodesystems.com</a><br><small>Kostenlos · Ohne Anmeldung · Ohne Tracking</small></footer><script>
+const entries=[
+['Ankommen','Heute beginnt dein Weg mit einem einzigen bewussten Moment.','Setze dich bequem hin. Atme dreimal langsam ein und aus. Spüre, wie deine Füße den Boden berühren.','Wie fühlt sich Ankommen gerade für dich an?'],
+['Ein Atemzug Ruhe','Du musst nicht alles gleichzeitig tragen.','Atme vier Sekunden ein und sechs Sekunden aus. Wiederhole dies fünfmal in deinem eigenen Tempo.','Was darf für einen Moment leichter werden?'],
+['Dankbarkeit','Auch kleine Dinge können dein Herz wärmen.','Denke an drei Dinge, für die du heute dankbar bist. Lass dir für jedes einen Atemzug Zeit.','Welcher Moment hat dir heute gutgetan?'],
+['Dein Körper','Dein Körper begleitet dich durch jeden Tag.','Wandere mit deiner Aufmerksamkeit langsam von den Füßen bis zum Kopf. Nimm wahr, ohne etwas verändern zu müssen.','Was möchte dein Körper dir heute zeigen?'],
+['Stille','Zwischen zwei Gedanken liegt ein Moment der Ruhe.','Lege dein Smartphone für zwei Minuten weg. Lausche den Geräuschen um dich herum.','Was hörst du, wenn du wirklich zuhörst?'],
+['Freundlichkeit','Ein freundlicher Gedanke kann den Tag verändern.','Lege eine Hand auf dein Herz und sage innerlich: Ich darf freundlich mit mir sein.','Was würdest du einem lieben Menschen heute sagen?'],
+['Licht entdecken','Es gibt oft mehr Helligkeit, als wir zuerst bemerken.','Suche bewusst einen Lichtmoment: eine Kerze, einen Sonnenstrahl oder ein freundliches Lächeln.','Wo war heute ein Lichtblick?'],
+['Loslassen','Nicht jeder Gedanke braucht deine Aufmerksamkeit.','Schreibe einen Gedanken auf, der dich beschäftigt. Atme aus und lege den Zettel bewusst beiseite.','Was musst du gerade nicht lösen?'],
+['Bewusst genießen','Ein kleiner Genuss verdient deine ganze Aufmerksamkeit.','Trinke eine Tasse Tee oder Wasser langsam. Spüre Temperatur, Geschmack und den Moment.','Was hast du heute bewusst genossen?'],
+['Deine Werte','Was dir wichtig ist, darf Raum bekommen.','Wähle einen Wert, der dich heute begleiten soll: Frieden, Vertrauen, Liebe oder einen eigenen.','Wie kannst du diesen Wert heute leben?'],
+['Wertschätzung','Anerkennung beginnt auch bei dir selbst.','Erinnere dich an etwas, das dir in den letzten Tagen gelungen ist. Würdige deinen Einsatz.','Worauf bist du heute stolz?'],
+['Naturmoment','Die Natur erinnert uns an den eigenen Rhythmus.','Blicke zwei Minuten aus dem Fenster oder gehe kurz nach draußen. Nimm Farben, Formen und Bewegung wahr.','Was hat dich in der Natur berührt?'],
+['Vertrauen','Du darfst deinen nächsten Schritt in Ruhe wählen.','Atme langsam und erinnere dich an eine Situation, die du bereits gut gemeistert hast.','Was stärkt dein Vertrauen in dich?'],
+['Ein echtes Lächeln','Freude darf ganz klein beginnen.','Erinnere dich an einen schönen Augenblick. Lass ihn innerlich noch einmal lebendig werden.','Was bringt dich heute zum Lächeln?'],
+['Grenzen spüren','Auch deine Bedürfnisse verdienen Beachtung.','Frage dich in Ruhe: Was brauche ich heute wirklich? Höre auf die erste ehrliche Antwort.','Wozu möchtest du heute Ja sagen?'],
+['Herzensverbindung','Nähe beginnt mit Aufmerksamkeit.','Denke an einen Menschen, dem du etwas Gutes wünschst. Sende ihm innerlich einen freundlichen Gedanken.','Wem möchtest du heute Wärme schenken?'],
+['Weniger müssen','Du darfst deinen Tag einfacher gestalten.','Wähle eine kleine Aufgabe, die du heute bewusst verschieben, vereinfachen oder abgeben kannst.','Was ist heute wirklich wichtig?'],
+['Achtsam gehen','Jeder Schritt kann dich ins Jetzt zurückbringen.','Gehe eine Minute langsam. Spüre bewusst das Abrollen deiner Füße und deinen Atem.','Wie verändert sich dein Gefühl beim langsamen Gehen?'],
+['Innere Ruhe','Ruhe darf mitten im Alltag entstehen.','Schließe, wenn angenehm, für eine Minute die Augen. Richte deine Aufmerksamkeit auf deinen Atem.','Wo in dir findest du einen ruhigen Ort?'],
+['Mitgefühl','Du darfst Mensch sein – mit allem, was dazugehört.','Denke an eine Herausforderung. Sage dir: Ich begegne mir heute mit Verständnis.','Was würde dir jetzt guttun?'],
+['Kleine Freude','Ein schöner Moment muss nicht groß sein.','Plane heute eine kleine Freude nur für dich: Musik, Spaziergang oder ein stilles Getränk.','Worauf freust du dich?'],
+['Frieden','Frieden beginnt oft mit einem sanften Innehalten.','Atme tief aus. Entspanne bewusst Schultern und Kiefer. Wiederhole: Ich darf diesen Moment annehmen.','Was schenkt dir inneren Frieden?'],
+['Liebe zeigen','Liebe wird durch kleine Gesten sichtbar.','Schenke heute dir selbst oder einem anderen Menschen eine aufrichtige, liebevolle Geste.','Welche Geste kommt von Herzen?'],
+['Dein Weihnachtsmoment','Du hast dir 24 kleine Einladungen zum Innehalten geschenkt.','Lege beide Hände auf dein Herz. Atme dreimal ruhig. Denke an einen Moment aus diesem Advent, den du bewahren möchtest.','Welches Gefühl möchtest du mit in die kommenden Tage nehmen?']
+];
+const gifts=[
+['✨','Dein Glücksfunke','Ziehe einen Gedanken für deinen Dezember.'],
+['🌬️','Atemgeschenk','Schenke dir drei bewusste Atemzüge.'],
+['💛','Goldene Dankbarkeit','Entdecke einen kleinen Dankbarkeitssatz.'],
+['🌿','Körpergruß','Wähle eine liebevolle Geste für deinen Körper.'],
+['🔔','Moment der Stille','Starte deine persönliche Ruheminute.'],
+['🎁','Nikolausgruß','Öffne eine kleine Botschaft für dich.'],
+['⭐','Lichtstern','Wähle einen Stern und entdecke seine Botschaft.'],
+['🍂','Loslass-Ritual','Schreibe auf, was du heute leichter nehmen möchtest.'],
+['☕','Genuss-Los','Ziehe einen achtsamen Genussmoment.'],
+['🧭','Wertefunke','Entdecke deinen Wert für heute.'],
+['🏅','Mutkarte','Schenke dir einen anerkennenden Satz.'],
+['🌲','Naturmission','Ziehe eine kleine Naturaufgabe.'],
+['🕯️','Vertrauenslicht','Entdecke eine Erinnerung an deine Stärke.'],
+['😊','Freudenfunke','Wähle eine kleine Freude für heute.'],
+['🫶','Für dich sorgen','Ziehe eine achtsame Selbstfürsorge-Idee.'],
+['💌','Herzenspost','Entdecke eine freundliche Botschaft zum Weitergeben.'],
+['🪶','Leichtigkeit','Wähle eine kleine Erleichterung für heute.'],
+['👣','Schrittezähler','Starte eine Minute achtsames Gehen.'],
+['🌙','Ruheinsel','Schenke dir eine stille Minute.'],
+['🤍','Mitgefühlsbrief','Entdecke einen Satz voller Verständnis.'],
+['🎶','Freudenmoment','Ziehe eine kleine Freude für deinen Tag.'],
+['🕊️','Friedensfunke','Wähle deinen Satz für innere Ruhe.'],
+['💖','Liebesstern','Entdecke eine Geste der Herzlichkeit.'],
+['🎄','Weihnachtsgeschenk','Öffne deinen Weihnachtsbrief und nimm einen Wunsch mit.']
+];
+const choices=[
+['Heute darf ein kleiner Anfang genügen.','Du kannst diesen Moment bewusst gestalten.','Dein Tempo ist wertvoll.'],
+['Atme ein: Ich bin hier. Atme aus: Ich komme an.','Ein Atemzug nach dem anderen.','Spüre den Boden unter deinen Füßen.'],
+['Ich bin dankbar für die kleinen Lichtblicke.','Ein freundlicher Blick ist ein Geschenk.','Heute entdecke ich etwas Schönes.'],
+['Lockere sanft deine Schultern.','Strecke dich so, wie es dir guttut.','Lege eine Hand auf dein Herz.'],
+['Lausche 30 Sekunden einem Geräusch.','Spüre für einen Moment deine Hände.','Genieße einen Atemzug in Stille.'],
+['Du bringst etwas Einzigartiges in diese Welt.','Heute darfst du dir selbst Freude schenken.','Ein Lächeln für dich – einfach so.'],
+['Du darfst leuchten, auch an stillen Tagen.','Ein kleiner Lichtblick kann viel verändern.','Dein inneres Licht begleitet dich.'],
+['Ich lasse für heute einen Gedanken ruhen.','Ich gebe mir Raum für Neues.','Ich darf sanft mit mir umgehen.'],
+['Trinke dein nächstes Getränk bewusst.','Genieße einen Bissen ganz langsam.','Höre ein Lieblingslied aufmerksam.'],
+['Frieden','Vertrauen','Verbundenheit'],
+['Ich würdige meinen Weg.','Ich erkenne meine Fortschritte an.','Ich bin mir heute ein guter Begleiter.'],
+['Entdecke drei Farben in der Natur.','Lausche dem Wind oder den Vögeln.','Betrachte einen Baum ganz bewusst.'],
+['Ich habe bereits Herausforderungen gemeistert.','Ich darf Schritt für Schritt wachsen.','Ich vertraue meinem eigenen Rhythmus.'],
+['Schenke dir dein Lieblingsgetränk.','Erinnere dich an einen lustigen Moment.','Lächle dir im Spiegel freundlich zu.'],
+['Nimm dir fünf Minuten Pause.','Frage dich: Was brauche ich gerade?','Sage heute bewusst Ja zu einer Pause.'],
+['Ich denke heute an dich.','Danke, dass es dich gibt.','Ich wünsche dir einen warmen Moment.'],
+['Vereinfache heute eine Kleinigkeit.','Erlaube dir einen ruhigen Übergang.','Lass eine Aufgabe für morgen liegen.'],
+['Spüre fünf Schritte ganz bewusst.','Achte auf das Abrollen deiner Füße.','Gehe einen Moment in deinem Tempo.'],
+['Ich darf zur Ruhe kommen.','Dieser Atemzug gehört mir.','Ich finde einen stillen Moment.'],
+['Ich darf freundlich mit mir sein.','Ich nehme meine Gefühle ernst.','Heute begegne ich mir mit Verständnis.'],
+['Tanze kurz zu einem Lieblingslied.','Schenke jemandem ein Lächeln.','Erinnere dich an einen schönen Augenblick.'],
+['Ich darf diesen Moment annehmen.','Frieden beginnt mit einem Atemzug.','Ich schenke mir heute Gelassenheit.'],
+['Sage jemandem ein ehrliches Danke.','Schenke dir selbst einen lieben Satz.','Teile einen freundlichen Gedanken.'],
+['Ich nehme Wärme und Zuversicht mit.','Ich schenke mir Zeit für das Wesentliche.','Ich trage meine Lichtblicke weiter.']
+];
+let giftTimer=null;
+function renderGift(day){
+ const target=document.getElementById('surprise'),g=gifts[day-1];
+ target.replaceChildren();const mark=document.createElement('div');mark.className='stars';mark.textContent=g[0];const heading=document.createElement('h3');heading.textContent=g[1];const intro=document.createElement('p');intro.textContent=g[2];const area=document.createElement('div');area.className='result';area.setAttribute('aria-live','polite');target.append(mark,heading,intro);
+ if([5,18,19].includes(day)){
+   const button=document.createElement('button');button.textContent='▶ 60 Sekunden starten';
+   const clock=document.createElement('div');clock.className='countdown';clock.textContent='01:00';
+   target.append(button,clock);
+   button.onclick=()=>{
+     if(giftTimer)clearInterval(giftTimer);
+     let remain=60;clock.textContent='01:00';area.textContent='';button.disabled=true;
+     giftTimer=setInterval(()=>{remain--;clock.textContent='00:'+String(remain).padStart(2,'0');
+       if(remain<=0){clearInterval(giftTimer);giftTimer=null;button.disabled=false;button.textContent='↻ Erneut starten';area.textContent='Deine kleine Auszeit ist vollendet. ✨'}
+     },1000);
+   };
+ }else if(day===8){
+   const input=document.createElement('textarea');input.placeholder='Was möchtest du heute leichter nehmen?';input.setAttribute('aria-label','Dein Loslassgedanke');
+   const button=document.createElement('button');button.textContent='🍂 Symbolisch loslassen';
+   target.append(input,button);
+   button.onclick=()=>{input.value='';area.textContent='Ein bewusster Atemzug – und ein wenig mehr Raum für dich. 🍂'};
+ }else if(day===24){
+   const button=document.createElement('button');button.textContent='💌 Weihnachtsbrief öffnen';
+   target.append(button);button.onclick=()=>{area.textContent='Frohe Weihnachten! Möge dein Herz Ruhe finden, dein Blick die kleinen Wunder entdecken und dein Weg von Vertrauen begleitet sein. Danke, dass du dir Zeit für dich geschenkt hast. ❤️';button.textContent='💌 Noch einmal lesen'};
+ }else{
+   const button=document.createElement('button');button.textContent=day===7?'⭐ Stern auswählen':'🎁 Überraschung entdecken';
+   target.append(button);let index=0;
+   button.onclick=()=>{area.textContent=choices[day-1][index%3];index++;button.textContent='✨ Noch einen Impuls entdecken'};
+ }
+ target.append(area);
+}
+const grid=document.getElementById('calendar'),dialog=document.getElementById('dialog'),msg=document.getElementById('message');const now=new Date();const isAdvent=now.getFullYear()===2026&&now.getMonth()===11;const maxDay=now.getFullYear()>2026?24:isAdvent?Math.min(now.getDate(),24):0;let selected=0;let opened=[];try{opened=JSON.parse(localStorage.getItem('ics-advent-2026-opened')||'[]')}catch(e){};function show(day){if(day>maxDay){msg.textContent='Türchen '+day+' öffnet sich am '+day+'. Dezember 2026. ✨';return}selected=day;const [title,intro,practice,question]=entries[day-1];document.getElementById('modal-day').textContent=day+'. DEZEMBER';document.getElementById('modal-title').textContent=title;document.getElementById('modal-intro').textContent=intro;document.getElementById('modal-practice').textContent=practice;document.getElementById('modal-question').textContent=question;renderGift(day);dialog.showModal();if(!opened.includes(day)){opened.push(day);try{localStorage.setItem('ics-advent-2026-opened',JSON.stringify(opened))}catch(e){};render()}}function render(){grid.innerHTML='';for(let day=1;day<=24;day++){const b=document.createElement('button');b.className='door'+(opened.includes(day)?' opened':'');b.type='button';b.setAttribute('aria-label','Türchen '+day+(day>maxDay?', noch verschlossen':', öffnen'));const n=document.createElement('b');n.textContent=day;const s=document.createElement('span');s.textContent=day>maxDay?'✦ verschlossen':opened.includes(day)?'♥ entdeckt':'✦ öffnen';b.append(n,s);b.addEventListener('click',()=>show(day));grid.append(b)}}render();function closeGift(){if(giftTimer){clearInterval(giftTimer);giftTimer=null}dialog.close()}document.getElementById('close').onclick=closeGift;document.getElementById('done').onclick=closeGift;dialog.addEventListener('close',()=>{if(giftTimer){clearInterval(giftTimer);giftTimer=null}});
+</script></body></html>
