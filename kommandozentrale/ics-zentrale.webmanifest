@@ -1,0 +1,18 @@
+{
+  "id": "./ics-kommandozentrale-v3-3.html",
+  "name": "ICS Zentrale",
+  "short_name": "ICS Zentrale",
+  "start_url": "./ics-kommandozentrale-v3-3.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "ics-zentrale-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
