@@ -1609,7 +1609,7 @@ a.card:hover{
 }
 </style></head>
 
-<body id="top">
+<body id="top"><nav id="icsReturnNav" aria-label="ICS Rücknavigation" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px 12px;background:#201c17;color:#f2e9da;font:500 13px system-ui;position:relative;z-index:2"><a id="icsPrevPage" href="https://ics-goldenes-portal.pages.dev/ics-bodycode-erlebniswelt.html" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">← Zur Erlebniswelt</a><a href="https://ics-goldenes-portal.pages.dev/" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">Goldenes Tor</a><a href="https://ics-entdecken.pages.dev/" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">Schnellsuche</a></nav>
 
 <!-- =========================================
      HEADER
@@ -2719,5 +2719,5 @@ document.addEventListener("DOMContentLoaded", function(){
 </script>
   
 </div>
-</body>
+<script>(()=>{const a=document.getElementById('icsPrevPage');try{const u=new URL(document.referrer);if(u.protocol==='https:'&&['ics-goldenes-portal.pages.dev','ics-entdecken.pages.dev','www.innercodesystems.com','innercodesystems.com'].includes(u.hostname)&&u.pathname!==location.pathname||u.protocol==='https:'&&['ics-goldenes-portal.pages.dev','ics-entdecken.pages.dev'].includes(u.hostname)&&u.hostname!==location.hostname){a.textContent='← Zurück';a.href=u.href;if(history.length>1)a.addEventListener('click',e=>{e.preventDefault();history.back()})}}catch{}})();</script></body>
 </html>
