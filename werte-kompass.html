@@ -51,7 +51,7 @@ user-select:none;
 @media print{body{background:white;color:#111}.progressTop,.actions,.hero{display:none}.card{box-shadow:none;background:white;color:#111;border:1px solid #ccc}p,.mini{color:#444}}
 </style>
 </head>
-<body>
+<body><nav id="icsReturnNav" aria-label="ICS Rücknavigation" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px 12px;background:#201c17;color:#f2e9da;font:500 13px system-ui;position:relative;z-index:2"><a id="icsPrevPage" href="https://ics-goldenes-portal.pages.dev/ICS-Kompasswelt-Panorama.html" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">← Zur Erlebniswelt</a><a href="https://ics-goldenes-portal.pages.dev/" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">Goldenes Tor</a><a href="https://ics-entdecken.pages.dev/" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">Schnellsuche</a></nav>
 <div class="progressTop hidden" id="prog"><div class="wrap"><div class="progressTrack"><span id="progBar" style="width:0"></span></div><div class="phase"><span>ENTDECKEN</span><span>ENTSCHEIDEN</span><span>REALITÄT</span><span>AUSWERTUNG</span><span>ACTION</span></div></div></div>
 <div class="wrap">
 
@@ -428,4 +428,4 @@ renderCloud();renderHistory();
 <div style="text-align:center;padding:24px 16px;font-size:12px;color:#777"><a href="https://www.innercodesystems.com/impressum.html" style="color:inherit">Impressum</a> · <a href="https://www.innercodesystems.com/datenschutz.html" style="color:inherit">Datenschutz</a></div>
 
 <script src="./ics-richtungsmodul.js?v=1" defer></script>
-</body></html>
+<script>(()=>{const a=document.getElementById('icsPrevPage');try{const u=new URL(document.referrer);if(u.protocol==='https:'&&['ics-goldenes-portal.pages.dev','ics-entdecken.pages.dev','www.innercodesystems.com','innercodesystems.com'].includes(u.hostname)&&u.pathname!==location.pathname||u.protocol==='https:'&&['ics-goldenes-portal.pages.dev','ics-entdecken.pages.dev'].includes(u.hostname)&&u.hostname!==location.hostname){a.textContent='← Zurück';a.href=u.href;if(history.length>1)a.addEventListener('click',e=>{e.preventDefault();history.back()})}}catch{}})();</script></body></html>
