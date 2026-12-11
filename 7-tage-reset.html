@@ -55,7 +55,7 @@ h1,h2,h3{font-family:"Playfair Display",serif;margin-top:0}h1{font-size:clamp(48
 }
 </style>
 </head>
-<body id="top">
+<body id="top"><nav id="icsReturnNav" aria-label="ICS Rücknavigation" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px 12px;background:#201c17;color:#f2e9da;font:500 13px system-ui;position:relative;z-index:2"><a id="icsPrevPage" href="https://ics-goldenes-portal.pages.dev/ics-reset-erlebniswelt.html" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">← Zur Erlebniswelt</a><a href="https://ics-goldenes-portal.pages.dev/" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">Goldenes Tor</a><a href="https://ics-entdecken.pages.dev/" style="color:#f2e9da;text-decoration:none;border:1px solid #806332;border-radius:8px;padding:7px 10px">Schnellsuche</a></nav>
 <header class="header">
 <a class="brand" href="ics-startseite.html"><span class="brand-mark">ICS</span><span><span class="brand-main">INNER CODE SYSTEMS</span><br><span class="brand-sub">BEWUSST · KLAR · WIRKSAM</span></span></a>
 <nav class="nav"><a href="ics-startseite.html">START</a><a href="inner.html">INNER</a><a href="body.html">BODY</a><a href="action.html">ACTION</a><a class="active" href="reset.html">RESET</a><a href="orientierung.html">ORIENTIERUNG</a><a href="https://app.innercodesystems.com/">MEIN ICS</a></nav>
@@ -108,4 +108,4 @@ updateProgress();
 </script>
 <script src="ics-mobile-navigation.js"></script>
 <script src="./ics-richtungsmodul.js?v=3" defer></script>
-</body></html>
+<script>(()=>{const a=document.getElementById('icsPrevPage');try{const u=new URL(document.referrer);if(u.protocol==='https:'&&['ics-goldenes-portal.pages.dev','ics-entdecken.pages.dev','www.innercodesystems.com','innercodesystems.com'].includes(u.hostname)&&u.pathname!==location.pathname||u.protocol==='https:'&&['ics-goldenes-portal.pages.dev','ics-entdecken.pages.dev'].includes(u.hostname)&&u.hostname!==location.hostname){a.textContent='← Zurück';a.href=u.href;if(history.length>1)a.addEventListener('click',e=>{e.preventDefault();history.back()})}}catch{}})();</script></body></html>
