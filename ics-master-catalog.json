@@ -18,8 +18,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/inner.html"
     },
     {
       "id": "body",
@@ -36,8 +37,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/body.html"
     },
     {
       "id": "action",
@@ -54,8 +56,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/action.html"
     },
     {
       "id": "reset",
@@ -72,8 +75,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/reset.html"
     },
     {
       "id": "orientierung",
@@ -90,8 +94,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/orientierung.html"
     },
     {
       "id": "glaubenssatz-kompass",
@@ -128,7 +133,8 @@
           "noindex": false,
           "length": 273862
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/glaubenssatz-kompass.html"
     },
     {
       "id": "schopfer-codefinder",
@@ -145,8 +151,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-schoepfer-codefinder.html"
     },
     {
       "id": "30-fragen-an-dich",
@@ -178,7 +185,8 @@
           "noindex": false,
           "length": 14335
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/30-fragen.html"
     },
     {
       "id": "transformationsmassage",
@@ -203,8 +211,9 @@
         "massage"
       ],
       "canonicalUrl": null,
-      "linkReview": "multiple-candidates",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/transformationsmassage.html"
     },
     {
       "id": "was-nahrt-dich",
@@ -244,7 +253,8 @@
           "noindex": false,
           "length": 32688
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/was-naehrt-dich.html"
     },
     {
       "id": "achtsamkeits-guide",
@@ -274,7 +284,8 @@
           "noindex": false,
           "length": 194028
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/achtsamkeits-guide/"
     },
     {
       "id": "modus-kompass",
@@ -306,7 +317,8 @@
           "noindex": false,
           "length": 17654
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/modus-kompass.html"
     },
     {
       "id": "ics-reset-check",
@@ -336,7 +348,8 @@
           "noindex": false,
           "length": 35773
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-reset-check.html"
     },
     {
       "id": "mikro-reset",
@@ -367,7 +380,8 @@
           "noindex": false,
           "length": 17453
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-mikro-reset.html"
     },
     {
       "id": "human-design",
@@ -384,8 +398,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/human-design.html"
     },
     {
       "id": "astrologie",
@@ -402,8 +417,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/astrologie.html"
     },
     {
       "id": "ics-akademie",
@@ -442,8 +458,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/persoenliche-begleitung.html"
     },
     {
       "id": "tool-bibliothek",
@@ -460,8 +477,9 @@
       ],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/tool-bibliothek.html"
     },
     {
       "id": "personliche-begegnung",
@@ -511,7 +529,8 @@
       ],
       "candidateUrls": [
         "https://www.innercodesystems.com/werte-kompass/",
-        "https://www.innercodesystems.com/werte-kompass.html?ics_from=kompasswelt"
+        "https://www.innercodesystems.com/werte-kompass.html?ics_from=kompasswelt",
+        "https://www.innercodesystems.com/werte-kompass.html"
       ],
       "descriptions": [
         "Was ist dir wirklich wichtig? Entdecke die Werte, die dich leiten und deinen Entscheidungen Richtung geben."
@@ -533,7 +552,8 @@
           "noindex": false,
           "length": 36390
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/werte-kompass.html"
     },
     {
       "id": "personlicher-inner-code",
@@ -553,7 +573,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "multiple-candidates",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://code.innercodesystems.com/"
     },
     {
       "id": "ics-app",
@@ -574,7 +595,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://app.innercodesystems.com/"
     },
     {
       "id": "dein-nachster-zug",
@@ -600,7 +622,8 @@
           "noindex": false,
           "length": 12298
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/dein-naechster-zug/"
     },
     {
       "id": "die-gesamte-ics-welt",
@@ -618,7 +641,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/"
     },
     {
       "id": "tribe-to-tribe",
@@ -628,15 +652,17 @@
         "entdecken"
       ],
       "candidateUrls": [
-        "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#tribe"
+        "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#tribe",
+        "https://www.innercodesystems.com/tribe-to-tribe.html"
       ],
       "descriptions": [],
       "keywords": [
         "TRIBE TO TRIBE Kostenlose Begegnungen und Gespräche. persönlich community kostenlos begegnungen"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/tribe-to-tribe.html"
     },
     {
       "id": "echte-begegnungen-wearereal",
@@ -654,7 +680,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-entdecken.pages.dev/we-are-real.html"
     },
     {
       "id": "deine-kompasswelt",
@@ -672,7 +699,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-goldenes-portal.pages.dev/ICS-Kompasswelt-Panorama.html"
     },
     {
       "id": "mein-alltag",
@@ -689,8 +717,9 @@
         "Mein Alltag Digitale Helfer und Organisation. tools alltag kalender"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-alltagswelt.html"
     },
     {
       "id": "spielewelt",
@@ -708,7 +737,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-goldenes-portal.pages.dev/ics-spielewelt.html"
     },
     {
       "id": "human-design-reports",
@@ -726,7 +756,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#reports"
     },
     {
       "id": "bucher-selbstcoaching",
@@ -744,7 +775,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#selbstcoaching"
     },
     {
       "id": "begleitung-begegnung",
@@ -762,7 +794,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#begleitung"
     },
     {
       "id": "ics-frequenzwelt",
@@ -782,7 +815,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-frequenzwelt.pages.dev/"
     },
     {
       "id": "ics-to-do-kalender",
@@ -798,7 +832,8 @@
       "keywords": [],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://innercodesystems.github.io/ics-todo-kalender/"
     },
     {
       "id": "trigger-kompass",
@@ -830,7 +865,8 @@
           "noindex": false,
           "length": 19733
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/trigger-kompass.html"
     },
     {
       "id": "entscheidungs-kompass",
@@ -861,7 +897,8 @@
           "noindex": false,
           "length": 8637
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-entscheidungs-kompass.html"
     },
     {
       "id": "gegenpol-generator",
@@ -876,8 +913,9 @@
       "descriptions": [],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/gegenpol-generator.html"
     },
     {
       "id": "meditations-bibliothek",
@@ -892,8 +930,9 @@
       "descriptions": [],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/meditationen.html"
     },
     {
       "id": "7-tage-reset",
@@ -908,8 +947,9 @@
       "descriptions": [],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/7-tage-reset.html"
     },
     {
       "id": "klarheits-kompass",
@@ -997,7 +1037,8 @@
       "keywords": [],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://ics-wort-metaphernkompass.peter-wicklein.workers.dev/"
     },
     {
       "id": "human-design-basic-report",
@@ -1012,8 +1053,9 @@
       "descriptions": [],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/human-design-basic.html"
     },
     {
       "id": "lebensaufgabe-potenzial",
@@ -1028,8 +1070,9 @@
       "descriptions": [],
       "keywords": [],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-not-confirmed",
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/lebensaufgabe-potenzial.html"
     },
     {
       "id": "blockadenloser-report",
@@ -1045,7 +1088,8 @@
       "keywords": [],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/blockadenloeser-report/"
     },
     {
       "id": "beziehungsreport",
@@ -1064,7 +1108,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "unverified",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/beziehungs-report/"
     },
     {
       "id": "ics-gefuehls-code",
@@ -1088,8 +1133,9 @@
         "ruhe"
       ],
       "publicationEnabled": false,
-      "linkReview": "unverified",
-      "ownerAssessment": "Vorhanden laut Peter"
+      "linkReview": "source-not-confirmed",
+      "ownerAssessment": "Vorhanden laut Peter",
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-gefuehls-code.html"
     },
     {
       "id": "99-inner-codes",
@@ -1116,7 +1162,8 @@
           "path": "99-inner-codes.html",
           "title": "99 Inner Codes – Inner Code Systems"
         }
-      ]
+      ],
+      "proposedCanonicalUrl": "https://app.innercodesystems.com/99-inner-codes.html"
     },
     {
       "id": "ics-veraenderungs-coach",
