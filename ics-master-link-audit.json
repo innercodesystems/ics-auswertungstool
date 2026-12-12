@@ -1,0 +1,85 @@
+{
+  "checkedAt": "2026-12-12",
+  "scope": "Source catalog consistency; no live HTTP checks",
+  "entries": 52,
+  "duplicateIds": [],
+  "conflicts": [
+    {
+      "id": "transformationsmassage",
+      "name": "Transformationsmassage",
+      "candidateUrls": [
+        "https://www.innercodesystems.com/transformationsmassage.html",
+        "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#massage"
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/transformationsmassage.html",
+      "previewUrl": null
+    },
+    {
+      "id": "was-nahrt-dich",
+      "name": "Was nährt dich?",
+      "candidateUrls": [
+        "https://www.innercodesystems.com/was-naehrt-dich.html",
+        "https://www.innercodesystems.com/was-naehrt-dich/"
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/was-naehrt-dich.html",
+      "previewUrl": "https://www.innercodesystems.com/was-naehrt-dich.html"
+    },
+    {
+      "id": "ics-reset-check",
+      "name": "RESET-Check",
+      "candidateUrls": [
+        "https://www.innercodesystems.com/ics-reset-check.html",
+        "https://www.innercodesystems.com/"
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-reset-check.html",
+      "previewUrl": "https://www.innercodesystems.com/ics-reset-check.html"
+    },
+    {
+      "id": "ics-akademie",
+      "name": "ICS Akademie",
+      "candidateUrls": [
+        "https://www.innercodesystems.com/ics-akademie.html",
+        "https://ics-goldenes-portal.pages.dev/ics-akademie-erlebniswelt-v2.html"
+      ],
+      "proposedCanonicalUrl": null,
+      "previewUrl": null
+    },
+    {
+      "id": "werte-kompass",
+      "name": "Werte-Kompass",
+      "candidateUrls": [
+        "https://www.innercodesystems.com/werte-kompass/",
+        "https://www.innercodesystems.com/werte-kompass.html?ics_from=kompasswelt",
+        "https://www.innercodesystems.com/werte-kompass.html"
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/werte-kompass.html",
+      "previewUrl": "https://www.innercodesystems.com/werte-kompass.html"
+    },
+    {
+      "id": "personlicher-inner-code",
+      "name": "Persönlicher Inner Code",
+      "candidateUrls": [
+        "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#inner-code-report",
+        "https://code.innercodesystems.com/"
+      ],
+      "proposedCanonicalUrl": "https://code.innercodesystems.com/",
+      "previewUrl": null
+    },
+    {
+      "id": "tribe-to-tribe",
+      "name": "TRIBE TO TRIBE",
+      "candidateUrls": [
+        "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#tribe",
+        "https://www.innercodesystems.com/tribe-to-tribe.html"
+      ],
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/tribe-to-tribe.html",
+      "previewUrl": null
+    }
+  ],
+  "open": [
+    "Live HTTP and cross-origin checks",
+    "Cal.com booking link review",
+    "App write access",
+    "Browser integration tests"
+  ]
+}
