@@ -17,7 +17,9 @@
         "Gedanken und innere Muster"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "body",
@@ -33,7 +35,9 @@
         "Körper und Energie"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "action",
@@ -49,7 +53,9 @@
         "Ins Handeln kommen"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "reset",
@@ -65,7 +71,9 @@
         "Neuausrichtung"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "orientierung",
@@ -81,7 +89,9 @@
         "Deinen Weg finden"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "glaubenssatz-kompass",
@@ -89,18 +99,22 @@
       "status": "review",
       "sources": [
         "wegweiser",
-        "entdecken"
+        "entdecken",
+        "kompasswelt"
       ],
       "candidateUrls": [
         "https://www.innercodesystems.com/glaubenssatz-kompass.html"
       ],
       "descriptions": [
-        "Überzeugungen erkennen"
+        "Überzeugungen erkennen",
+        "Erkenne Überzeugungen, die dich begleiten – und entdecke neue Sichtweisen auf dich selbst."
       ],
       "keywords": [
         "Glaubenssatz-Kompass Innere Überzeugungen erkennen. INNER CODE TOOLS Glaubenssätze Muster glaubenssatz generator glaubenssatzgenerator glaubenssaetze überzeugung blockaden"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "schopfer-codefinder",
@@ -116,7 +130,9 @@
         "Neue innere Codes"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "30-fragen-an-dich",
@@ -135,7 +151,9 @@
       "keywords": [
         "30 Fragen an dich Deine persönliche Standortbestimmung. INNER CODE TOOLS Reflexion Klarheit"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "transformationsmassage",
@@ -155,7 +173,9 @@
       "keywords": [
         "Transformationsmassage 90 Minuten Zeit für dich im ICS-Wirkungsraum Überlingen. persönlich kontakt coaching massage entspannung körperarbeit 90 euro"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "multiple-candidates",
+      "publicationEnabled": false
     },
     {
       "id": "was-nahrt-dich",
@@ -175,7 +195,9 @@
       "keywords": [
         "Was nährt dich? Finde heraus, was dir Kraft gibt und dich stärkt. BODY CODE Energie Ruhe Körper Balance Kraft entspannung wohlbefinden erholung"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "multiple-candidates",
+      "publicationEnabled": false
     },
     {
       "id": "achtsamkeits-guide",
@@ -191,23 +213,29 @@
         "Achtsamkeit im Alltag"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "modus-kompass",
       "name": "Modus-Kompass",
       "status": "review",
       "sources": [
-        "wegweiser"
+        "wegweiser",
+        "kompasswelt"
       ],
       "candidateUrls": [
         "https://www.innercodesystems.com/modus-kompass.html"
       ],
       "descriptions": [
-        "Energie bewusst lenken"
+        "Energie bewusst lenken",
+        "Erkenne, in welchem inneren Modus du gerade bist, und finde eine neue Ausrichtung."
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "ics-reset-check",
@@ -227,7 +255,9 @@
       "keywords": [
         "ICS RESET Check Kostenloser Check und Auswertung. INNER CODE TOOLS RESET Standortbestimmung entspannung stress"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "multiple-candidates",
+      "publicationEnabled": false
     },
     {
       "id": "mikro-reset",
@@ -243,7 +273,9 @@
         "Kurze bewusste Pause"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "human-design",
@@ -259,7 +291,9 @@
         "Potenziale entdecken"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "astrologie",
@@ -275,7 +309,9 @@
         "Astrologische Perspektiven"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "ics-akademie",
@@ -295,7 +331,9 @@
       "keywords": [
         "ICS Akademie Wissen, Übungen und Erkenntnisse. inner code tools lernen akademie"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "multiple-candidates",
+      "publicationEnabled": false
     },
     {
       "id": "personliche-begleitung",
@@ -311,7 +349,9 @@
         "Individuelle Unterstützung"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "tool-bibliothek",
@@ -327,7 +367,9 @@
         "Alle ICS-Werkzeuge"
       ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "personliche-begegnung",
@@ -341,7 +383,9 @@
       "keywords": [
         "Persönliche Begegnung Lass uns kennenlernen und miteinander ins Gespräch kommen. persönlich kontakt coaching massage"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "missing",
+      "publicationEnabled": false
     },
     {
       "id": "raus-aus-alten-mustern",
@@ -357,39 +401,51 @@
       "keywords": [
         "Raus aus alten Mustern Dein persönlicher Begleiter für bewusste Veränderung. INNER CODE Glaubenssätze Loslassen Veränderung Selbstcoaching Gewohnheiten glaubenssatz gewohnheit"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "werte-kompass",
       "name": "Werte-Kompass",
       "status": "review",
       "sources": [
-        "entdecken"
+        "entdecken",
+        "kompasswelt"
       ],
       "candidateUrls": [
-        "https://www.innercodesystems.com/werte-kompass/"
+        "https://www.innercodesystems.com/werte-kompass/",
+        "https://www.innercodesystems.com/werte-kompass.html?ics_from=kompasswelt"
       ],
-      "descriptions": [],
+      "descriptions": [
+        "Was ist dir wirklich wichtig? Entdecke die Werte, die dich leiten und deinen Entscheidungen Richtung geben."
+      ],
       "keywords": [
         "Werte-Kompass Entdecke, was dir wirklich wichtig ist. INNER CODE Werte Entscheidungen Orientierung Klarheit wertekompass"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "multiple-candidates",
+      "publicationEnabled": false
     },
     {
       "id": "personlicher-inner-code",
       "name": "Persönlicher Inner Code",
       "status": "review",
       "sources": [
-        "entdecken"
+        "entdecken",
+        "angebotswelt"
       ],
       "candidateUrls": [
-        "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#inner-code-report"
+        "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#inner-code-report",
+        "https://code.innercodesystems.com/"
       ],
       "descriptions": [],
       "keywords": [
         "Persönlicher Inner Code Entdecke neue Perspektiven auf deine Persönlichkeit. INNER CODE Human Design Persönlichkeit Selbstliebe Report mein report analyse auswertung geburtsdaten"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "multiple-candidates",
+      "publicationEnabled": false
     },
     {
       "id": "ics-app",
@@ -405,7 +461,9 @@
       "keywords": [
         "ICS App Deine digitale ICS-Welt entdecken. TOOLS Kompasse Anwendungen Tools"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "dein-nachster-zug",
@@ -421,7 +479,9 @@
       "keywords": [
         "Dein nächster Zug Spielerisch neue Perspektiven entdecken. TOOLS Spiel Entscheidungen"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "die-gesamte-ics-welt",
@@ -437,7 +497,9 @@
       "keywords": [
         "Die gesamte ICS-Welt Weitere Impulse, Begegnungen und Angebote. WEBSITE Glaubenssätze RESET Massage Beziehungen Selbstvertrauen Suche"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "tribe-to-tribe",
@@ -453,7 +515,9 @@
       "keywords": [
         "TRIBE TO TRIBE Kostenlose Begegnungen und Gespräche. persönlich community kostenlos begegnungen"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "echte-begegnungen-wearereal",
@@ -469,7 +533,9 @@
       "keywords": [
         "Echte Begegnungen WeAreReal Adventskalender Gemeinschaft persönlich community kostenlos begegnungen inner code tools"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "deine-kompasswelt",
@@ -485,7 +551,9 @@
       "keywords": [
         "Deine Kompasswelt Orientierung und persönliche Entwicklung. inner code tools kompass"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "mein-alltag",
@@ -501,7 +569,9 @@
       "keywords": [
         "Mein Alltag Digitale Helfer und Organisation. tools alltag kalender"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "spielewelt",
@@ -517,7 +587,9 @@
       "keywords": [
         "Spielewelt Spielerisch neue Perspektiven entdecken. tools spiele"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "human-design-reports",
@@ -533,7 +605,9 @@
       "keywords": [
         "Human Design &amp; Reports inner code kostenlos human design astrologie persönlichkeit report blockaden beziehung mein report analyse basic report"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "bucher-selbstcoaching",
@@ -549,7 +623,9 @@
       "keywords": [
         "Bücher &amp; Selbstcoaching inner code tools buch bücher selbstcoaching reset mikro-reset 99 inner codes 7 tage reset entspannung buch"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "begleitung-begegnung",
@@ -565,7 +641,9 @@
       "keywords": [
         "Begleitung &amp; Begegnung persönlich body code coaching begleitung massage reset entspannung coaching"
       ],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "ics-frequenzwelt",
@@ -579,7 +657,9 @@
       ],
       "descriptions": [],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "ics-to-do-kalender",
@@ -593,35 +673,47 @@
       ],
       "descriptions": [],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "trigger-kompass",
       "name": "Trigger-Kompass",
       "status": "review",
       "sources": [
-        "additional"
+        "additional",
+        "kompasswelt"
       ],
       "candidateUrls": [
         "https://www.innercodesystems.com/trigger-kompass.html"
       ],
-      "descriptions": [],
+      "descriptions": [
+        "Entdecke, welche Situationen dich berühren und welche Muster dabei sichtbar werden."
+      ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "entscheidungs-kompass",
       "name": "Entscheidungs-Kompass",
       "status": "review",
       "sources": [
-        "additional"
+        "additional",
+        "kompasswelt"
       ],
       "candidateUrls": [
         "https://www.innercodesystems.com/ics-entscheidungs-kompass.html"
       ],
-      "descriptions": [],
+      "descriptions": [
+        "Gewinne Orientierung, wenn du vor einer Entscheidung stehst."
+      ],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "gegenpol-generator",
@@ -635,7 +727,9 @@
       ],
       "descriptions": [],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "meditations-bibliothek",
@@ -649,7 +743,9 @@
       ],
       "descriptions": [],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     },
     {
       "id": "7-tage-reset",
@@ -663,7 +759,139 @@
       ],
       "descriptions": [],
       "keywords": [],
-      "canonicalUrl": null
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
+    },
+    {
+      "id": "klarheits-kompass",
+      "name": "Klarheits-Kompass",
+      "status": "review",
+      "sources": [
+        "kompasswelt"
+      ],
+      "candidateUrls": [],
+      "descriptions": [
+        "Wenn deine Gedanken kreisen: Finde Orientierung und nähere dich deinem nächsten Schritt."
+      ],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "missing",
+      "publicationEnabled": false
+    },
+    {
+      "id": "ics-tiefenkompass",
+      "name": "ICS Tiefenkompass",
+      "status": "review",
+      "sources": [
+        "kompasswelt"
+      ],
+      "candidateUrls": [],
+      "descriptions": [
+        "Schau behutsam hinter wiederkehrende Muster und erkunde, was sie in dir auslösen."
+      ],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "missing",
+      "publicationEnabled": false
+    },
+    {
+      "id": "ics-fragenkompass",
+      "name": "ICS Fragenkompass",
+      "status": "review",
+      "sources": [
+        "kompasswelt"
+      ],
+      "candidateUrls": [],
+      "descriptions": [
+        "Manchmal öffnet die richtige Frage eine neue Tür. Entdecke Perspektiven, die du noch nicht gesehen hast."
+      ],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "missing",
+      "publicationEnabled": false
+    },
+    {
+      "id": "wort-metaphernkompass",
+      "name": "Wort- & Metaphernkompass",
+      "status": "review",
+      "sources": [
+        "kompasswelt"
+      ],
+      "candidateUrls": [
+        "https://ics-wort-metaphernkompass.peter-wicklein.workers.dev/"
+      ],
+      "descriptions": [
+        "Entdecke die Kraft von Worten, inneren Bildern und Metaphern für deine persönliche Entwicklung."
+      ],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
+    },
+    {
+      "id": "human-design-basic-report",
+      "name": "Human Design Basic Report",
+      "status": "review",
+      "sources": [
+        "angebotswelt"
+      ],
+      "candidateUrls": [
+        "https://www.innercodesystems.com/human-design-basic.html"
+      ],
+      "descriptions": [],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
+    },
+    {
+      "id": "lebensaufgabe-potenzial",
+      "name": "Lebensaufgabe & Potenzial",
+      "status": "review",
+      "sources": [
+        "angebotswelt"
+      ],
+      "candidateUrls": [
+        "https://www.innercodesystems.com/lebensaufgabe-potenzial.html"
+      ],
+      "descriptions": [],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
+    },
+    {
+      "id": "blockadenloser-report",
+      "name": "Blockadenlöser-Report",
+      "status": "review",
+      "sources": [
+        "angebotswelt"
+      ],
+      "candidateUrls": [
+        "https://www.innercodesystems.com/blockadenloeser-report/"
+      ],
+      "descriptions": [],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
+    },
+    {
+      "id": "beziehungsreport",
+      "name": "Beziehungsreport",
+      "status": "review",
+      "sources": [
+        "angebotswelt"
+      ],
+      "candidateUrls": [
+        "https://www.innercodesystems.com/beziehungs-report/"
+      ],
+      "descriptions": [],
+      "keywords": [],
+      "canonicalUrl": null,
+      "linkReview": "unverified",
+      "publicationEnabled": false
     }
   ],
   "excluded": [
