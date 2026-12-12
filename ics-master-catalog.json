@@ -119,8 +119,16 @@
         "überzeugungen"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "glaubenssatz-kompass.html",
+          "title": "ICS Glaubenssatz-Kompass V8 – Vernetzte ICS Wege",
+          "noindex": false,
+          "length": 273862
+        }
+      ]
     },
     {
       "id": "schopfer-codefinder",
@@ -161,8 +169,16 @@
         "klarheit"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "30-fragen.html",
+          "title": "30 Fragen an dich – INNER CODE SYSTEMS",
+          "noindex": false,
+          "length": 14335
+        }
+      ]
     },
     {
       "id": "transformationsmassage",
@@ -213,8 +229,22 @@
         "ressourcen"
       ],
       "canonicalUrl": null,
-      "linkReview": "multiple-candidates",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "was-naehrt-dich/index.html",
+          "title": "Weiterleitung – Was nährt dich?",
+          "noindex": true,
+          "length": 688
+        },
+        {
+          "path": "was-naehrt-dich.html",
+          "title": "Was nährt dich gerade? – ICS",
+          "noindex": false,
+          "length": 32688
+        }
+      ]
     },
     {
       "id": "achtsamkeits-guide",
@@ -235,8 +265,16 @@
         "gegenwart"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "achtsamkeits-guide/index.html",
+          "title": "Dein Moment · ICS Achtsamkeits-Guide",
+          "noindex": false,
+          "length": 194028
+        }
+      ]
     },
     {
       "id": "modus-kompass",
@@ -259,8 +297,16 @@
         "muster"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "modus-kompass.html",
+          "title": "ICS Modus-Kompass | Vom Funktionieren ins Gestalten",
+          "noindex": false,
+          "length": 17654
+        }
+      ]
     },
     {
       "id": "ics-reset-check",
@@ -281,8 +327,16 @@
         "ICS RESET Check Kostenloser Check und Auswertung. INNER CODE TOOLS RESET Standortbestimmung entspannung stress"
       ],
       "canonicalUrl": null,
-      "linkReview": "multiple-candidates",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "ics-reset-check.html",
+          "title": "ICS RESET-Check",
+          "noindex": false,
+          "length": 35773
+        }
+      ]
     },
     {
       "id": "mikro-reset",
@@ -304,8 +358,16 @@
         "überforderung"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "ics-mikro-reset.html",
+          "title": "ICS Mikro-RESET",
+          "noindex": false,
+          "length": 17453
+        }
+      ]
     },
     {
       "id": "human-design",
@@ -462,8 +524,16 @@
         "orientierung"
       ],
       "canonicalUrl": null,
-      "linkReview": "multiple-candidates",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "werte-kompass.html",
+          "title": "ICS Werte-Kompass · Premium",
+          "noindex": false,
+          "length": 36390
+        }
+      ]
     },
     {
       "id": "personlicher-inner-code",
@@ -521,8 +591,16 @@
         "Dein nächster Zug Spielerisch neue Perspektiven entdecken. TOOLS Spiel Entscheidungen"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "dein-naechster-zug/index.html",
+          "title": "Dein nächster Zug – Kostenlos spielen | INNER CODE SYSTEMS",
+          "noindex": false,
+          "length": 12298
+        }
+      ]
     },
     {
       "id": "die-gesamte-ics-welt",
@@ -743,8 +821,16 @@
         "muster"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "trigger-kompass.html",
+          "title": "ICS Trigger-Kompass V3",
+          "noindex": false,
+          "length": 19733
+        }
+      ]
     },
     {
       "id": "entscheidungs-kompass",
@@ -766,8 +852,16 @@
         "orientierung"
       ],
       "canonicalUrl": null,
-      "linkReview": "unverified",
-      "publicationEnabled": false
+      "linkReview": "source-confirmed-live-unverified",
+      "publicationEnabled": false,
+      "sourceAudit": [
+        {
+          "path": "ics-entscheidungs-kompass.html",
+          "title": "ICS Entscheidungs-Kompass",
+          "noindex": false,
+          "length": 8637
+        }
+      ]
     },
     {
       "id": "gegenpol-generator",
