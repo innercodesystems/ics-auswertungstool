@@ -116,5 +116,42 @@
         "innere codes"
       ]
     }
+  ],
+  "sales": [
+    {
+      "id": "sales-0",
+      "name": "Persönlicher Inner Code",
+      "url": "https://code.innercodesystems.com/"
+    },
+    {
+      "id": "sales-1",
+      "name": "Transformationsmassage",
+      "url": "https://www.innercodesystems.com/transformationsmassage.html"
+    },
+    {
+      "id": "sales-2",
+      "name": "Termin buchen",
+      "url": "https://cal.com/innercodesystems/ics-transformationsmassage"
+    },
+    {
+      "id": "sales-3",
+      "name": "Goldenes Tor",
+      "url": "https://ics-goldenes-portal.pages.dev/"
+    },
+    {
+      "id": "sales-4",
+      "name": "Angebotswelt",
+      "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html"
+    },
+    {
+      "id": "sales-5",
+      "name": "Schnellsuche",
+      "url": "https://ics-entdecken.pages.dev/"
+    },
+    {
+      "id": "sales-6",
+      "name": "TRIBE TO TRIBE",
+      "url": "https://www.innercodesystems.com/tribe-to-tribe.html"
+    }
   ]
 }
