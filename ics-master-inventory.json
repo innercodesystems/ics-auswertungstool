@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "note": "Bestandsaufnahme, keine Live-Freigabe. Zieladressen und Zuordnungen vor Integration prüfen.",
+  "sources": {
+    "wegweiser": [
+      {
+        "name": "INNER",
+        "url": "https://www.innercodesystems.com/inner.html",
+        "description": "Gedanken und innere Muster"
+      },
+      {
+        "name": "BODY",
+        "url": "https://www.innercodesystems.com/body.html",
+        "description": "Körper und Energie"
+      },
+      {
+        "name": "ACTION",
+        "url": "https://www.innercodesystems.com/action.html",
+        "description": "Ins Handeln kommen"
+      },
+      {
+        "name": "RESET",
+        "url": "https://www.innercodesystems.com/reset.html",
+        "description": "Neuausrichtung"
+      },
+      {
+        "name": "ORIENTIERUNG",
+        "url": "https://www.innercodesystems.com/orientierung.html",
+        "description": "Deinen Weg finden"
+      },
+      {
+        "name": "Glaubenssatz-Kompass",
+        "url": "https://www.innercodesystems.com/glaubenssatz-kompass.html",
+        "description": "Überzeugungen erkennen"
+      },
+      {
+        "name": "Schöpfer-Codefinder",
+        "url": "https://www.innercodesystems.com/ics-schoepfer-codefinder.html",
+        "description": "Neue innere Codes"
+      },
+      {
+        "name": "30 Fragen",
+        "url": "https://www.innercodesystems.com/30-fragen.html",
+        "description": "Selbstreflexion"
+      },
+      {
+        "name": "Transformationsmassage",
+        "url": "https://www.innercodesystems.com/transformationsmassage.html",
+        "description": "Körperarbeit und Berührung"
+      },
+      {
+        "name": "Was nährt dich?",
+        "url": "https://www.innercodesystems.com/was-naehrt-dich.html",
+        "description": "Kraftquellen entdecken"
+      },
+      {
+        "name": "Achtsamkeits-Guide",
+        "url": "https://www.innercodesystems.com/achtsamkeits-guide/",
+        "description": "Achtsamkeit im Alltag"
+      },
+      {
+        "name": "Modus-Kompass",
+        "url": "https://www.innercodesystems.com/modus-kompass.html",
+        "description": "Energie bewusst lenken"
+      },
+      {
+        "name": "RESET-Check",
+        "url": "https://www.innercodesystems.com/ics-reset-check.html",
+        "description": "Standortbestimmung"
+      },
+      {
+        "name": "Mikro-RESET",
+        "url": "https://www.innercodesystems.com/ics-mikro-reset.html",
+        "description": "Kurze bewusste Pause"
+      },
+      {
+        "name": "Human Design",
+        "url": "https://www.innercodesystems.com/human-design.html",
+        "description": "Potenziale entdecken"
+      },
+      {
+        "name": "Astrologie",
+        "url": "https://www.innercodesystems.com/astrologie.html",
+        "description": "Astrologische Perspektiven"
+      },
+      {
+        "name": "ICS Akademie",
+        "url": "https://www.innercodesystems.com/ics-akademie.html",
+        "description": "Digitale Angebote und Reports"
+      },
+      {
+        "name": "Persönliche Begleitung",
+        "url": "https://www.innercodesystems.com/persoenliche-begleitung.html",
+        "description": "Individuelle Unterstützung"
+      },
+      {
+        "name": "Tool-Bibliothek",
+        "url": "https://www.innercodesystems.com/tool-bibliothek.html",
+        "description": "Alle ICS-Werkzeuge"
+      }
+    ],
+    "entdecken": [
+      {
+        "url": null,
+        "name": "Persönliche Begegnung",
+        "keywords": "Persönliche Begegnung Lass uns kennenlernen und miteinander ins Gespräch kommen. persönlich kontakt coaching massage"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#massage",
+        "name": "Transformationsmassage",
+        "keywords": "Transformationsmassage 90 Minuten Zeit für dich im ICS-Wirkungsraum Überlingen. persönlich kontakt coaching massage entspannung körperarbeit 90 euro"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#muster",
+        "name": "Raus aus alten Mustern",
+        "keywords": "Raus aus alten Mustern Dein persönlicher Begleiter für bewusste Veränderung. INNER CODE Glaubenssätze Loslassen Veränderung Selbstcoaching Gewohnheiten glaubenssatz gewohnheit"
+      },
+      {
+        "url": "https://www.innercodesystems.com/werte-kompass/",
+        "name": "Werte-Kompass",
+        "keywords": "Werte-Kompass Entdecke, was dir wirklich wichtig ist. INNER CODE Werte Entscheidungen Orientierung Klarheit wertekompass"
+      },
+      {
+        "url": "https://www.innercodesystems.com/was-naehrt-dich/",
+        "name": "Was nährt dich?",
+        "keywords": "Was nährt dich? Finde heraus, was dir Kraft gibt und dich stärkt. BODY CODE Energie Ruhe Körper Balance Kraft entspannung wohlbefinden erholung"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#inner-code-report",
+        "name": "Persönlicher Inner Code",
+        "keywords": "Persönlicher Inner Code Entdecke neue Perspektiven auf deine Persönlichkeit. INNER CODE Human Design Persönlichkeit Selbstliebe Report mein report analyse auswertung geburtsdaten"
+      },
+      {
+        "url": "https://app.innercodesystems.com/",
+        "name": "ICS App",
+        "keywords": "ICS App Deine digitale ICS-Welt entdecken. TOOLS Kompasse Anwendungen Tools"
+      },
+      {
+        "url": "https://www.innercodesystems.com/dein-naechster-zug/",
+        "name": "Dein nächster Zug",
+        "keywords": "Dein nächster Zug Spielerisch neue Perspektiven entdecken. TOOLS Spiel Entscheidungen"
+      },
+      {
+        "url": "https://www.innercodesystems.com/30-fragen.html",
+        "name": "30 Fragen an dich",
+        "keywords": "30 Fragen an dich Deine persönliche Standortbestimmung. INNER CODE TOOLS Reflexion Klarheit"
+      },
+      {
+        "url": "https://www.innercodesystems.com/",
+        "name": "ICS RESET Check",
+        "keywords": "ICS RESET Check Kostenloser Check und Auswertung. INNER CODE TOOLS RESET Standortbestimmung entspannung stress"
+      },
+      {
+        "url": "https://www.innercodesystems.com/glaubenssatz-kompass.html",
+        "name": "Glaubenssatz-Kompass",
+        "keywords": "Glaubenssatz-Kompass Innere Überzeugungen erkennen. INNER CODE TOOLS Glaubenssätze Muster glaubenssatz generator glaubenssatzgenerator glaubenssaetze überzeugung blockaden"
+      },
+      {
+        "url": "https://www.innercodesystems.com/",
+        "name": "Die gesamte ICS-Welt",
+        "keywords": "Die gesamte ICS-Welt Weitere Impulse, Begegnungen und Angebote. WEBSITE Glaubenssätze RESET Massage Beziehungen Selbstvertrauen Suche"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#tribe",
+        "name": "TRIBE TO TRIBE",
+        "keywords": "TRIBE TO TRIBE Kostenlose Begegnungen und Gespräche. persönlich community kostenlos begegnungen"
+      },
+      {
+        "url": "https://ics-entdecken.pages.dev/we-are-real.html",
+        "name": "Echte Begegnungen – WeAreReal",
+        "keywords": "Echte Begegnungen WeAreReal Adventskalender Gemeinschaft persönlich community kostenlos begegnungen inner code tools"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ICS-Kompasswelt-Panorama.html",
+        "name": "Deine Kompasswelt",
+        "keywords": "Deine Kompasswelt Orientierung und persönliche Entwicklung. inner code tools kompass"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-akademie-erlebniswelt-v2.html",
+        "name": "ICS Akademie",
+        "keywords": "ICS Akademie Wissen, Übungen und Erkenntnisse. inner code tools lernen akademie"
+      },
+      {
+        "url": "https://www.innercodesystems.com/ics-alltagswelt.html",
+        "name": "Mein Alltag",
+        "keywords": "Mein Alltag Digitale Helfer und Organisation. tools alltag kalender"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-spielewelt.html",
+        "name": "Spielewelt",
+        "keywords": "Spielewelt Spielerisch neue Perspektiven entdecken. tools spiele"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#reports",
+        "name": "Human Design & Reports",
+        "keywords": "Human Design &amp; Reports inner code kostenlos human design astrologie persönlichkeit report blockaden beziehung mein report analyse basic report"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#selbstcoaching",
+        "name": "Bücher & Selbstcoaching",
+        "keywords": "Bücher &amp; Selbstcoaching inner code tools buch bücher selbstcoaching reset mikro-reset 99 inner codes 7 tage reset entspannung buch"
+      },
+      {
+        "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html#begleitung",
+        "name": "Begleitung & Begegnung",
+        "keywords": "Begleitung &amp; Begegnung persönlich body code coaching begleitung massage reset entspannung coaching"
+      }
+    ],
+    "additional": [
+      {
+        "name": "ICS Frequenzwelt",
+        "url": "https://ics-frequenzwelt.pages.dev/"
+      },
+      {
+        "name": "ICS To-do-Kalender",
+        "url": "https://innercodesystems.github.io/ics-todo-kalender/"
+      },
+      {
+        "name": "Trigger-Kompass",
+        "url": "https://www.innercodesystems.com/trigger-kompass.html"
+      },
+      {
+        "name": "Entscheidungs-Kompass",
+        "url": "https://www.innercodesystems.com/ics-entscheidungs-kompass.html"
+      },
+      {
+        "name": "Gegenpol-Generator",
+        "url": "https://www.innercodesystems.com/gegenpol-generator.html"
+      },
+      {
+        "name": "Meditations-Bibliothek",
+        "url": "https://www.innercodesystems.com/meditationen.html"
+      },
+      {
+        "name": "7-Tage RESET",
+        "url": "https://www.innercodesystems.com/7-tage-reset.html"
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "name": "Geld-Kompass",
+      "reason": "in Entwicklung"
+    }
+  ]
+}
