@@ -1094,12 +1094,14 @@
     {
       "id": "99-inner-codes",
       "name": "99 Inner Codes",
-      "status": "embedded-unverified",
+      "status": "implementation-found",
       "ownerAssessment": "Buch und interaktive Version innerhalb der ICS App laut Peter; kein separater Einstieg erforderlich.",
       "sources": [
         "owner-assessment"
       ],
-      "candidateUrls": [],
+      "candidateUrls": [
+        "https://app.innercodesystems.com/99-inner-codes.html"
+      ],
       "canonicalUrl": null,
       "descriptions": [],
       "keywords": [
@@ -1107,7 +1109,14 @@
         "innere codes"
       ],
       "publicationEnabled": false,
-      "linkReview": "missing"
+      "linkReview": "source-confirmed-live-unverified",
+      "sourceAudit": [
+        {
+          "repository": "innercodesystems/ics-pwa-v6",
+          "path": "99-inner-codes.html",
+          "title": "99 Inner Codes – Inner Code Systems"
+        }
+      ]
     },
     {
       "id": "ics-veraenderungs-coach",
