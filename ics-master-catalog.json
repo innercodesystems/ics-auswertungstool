@@ -134,7 +134,9 @@
           "length": 273862
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/glaubenssatz-kompass.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/glaubenssatz-kompass.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/glaubenssatz-kompass.html"
     },
     {
       "id": "schopfer-codefinder",
@@ -186,7 +188,9 @@
           "length": 14335
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/30-fragen.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/30-fragen.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/30-fragen.html"
     },
     {
       "id": "transformationsmassage",
@@ -254,7 +258,9 @@
           "length": 32688
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/was-naehrt-dich.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/was-naehrt-dich.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/was-naehrt-dich.html"
     },
     {
       "id": "achtsamkeits-guide",
@@ -285,7 +291,9 @@
           "length": 194028
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/achtsamkeits-guide/"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/achtsamkeits-guide/",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/achtsamkeits-guide/"
     },
     {
       "id": "modus-kompass",
@@ -318,7 +326,9 @@
           "length": 17654
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/modus-kompass.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/modus-kompass.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/modus-kompass.html"
     },
     {
       "id": "ics-reset-check",
@@ -349,7 +359,9 @@
           "length": 35773
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-reset-check.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-reset-check.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/ics-reset-check.html"
     },
     {
       "id": "mikro-reset",
@@ -381,7 +393,9 @@
           "length": 17453
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-mikro-reset.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-mikro-reset.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/ics-mikro-reset.html"
     },
     {
       "id": "human-design",
@@ -553,7 +567,9 @@
           "length": 36390
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/werte-kompass.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/werte-kompass.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/werte-kompass.html"
     },
     {
       "id": "personlicher-inner-code",
@@ -623,7 +639,9 @@
           "length": 12298
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/dein-naechster-zug/"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/dein-naechster-zug/",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/dein-naechster-zug/"
     },
     {
       "id": "die-gesamte-ics-welt",
@@ -866,7 +884,9 @@
           "length": 19733
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/trigger-kompass.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/trigger-kompass.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/trigger-kompass.html"
     },
     {
       "id": "entscheidungs-kompass",
@@ -898,7 +918,9 @@
           "length": 8637
         }
       ],
-      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-entscheidungs-kompass.html"
+      "proposedCanonicalUrl": "https://www.innercodesystems.com/ics-entscheidungs-kompass.html",
+      "previewEnabled": true,
+      "previewUrl": "https://www.innercodesystems.com/ics-entscheidungs-kompass.html"
     },
     {
       "id": "gegenpol-generator",
@@ -1163,7 +1185,9 @@
           "title": "99 Inner Codes – Inner Code Systems"
         }
       ],
-      "proposedCanonicalUrl": "https://app.innercodesystems.com/99-inner-codes.html"
+      "proposedCanonicalUrl": "https://app.innercodesystems.com/99-inner-codes.html",
+      "previewEnabled": true,
+      "previewUrl": "https://app.innercodesystems.com/99-inner-codes.html"
     },
     {
       "id": "ics-veraenderungs-coach",
@@ -1187,6 +1211,43 @@
     {
       "name": "Geld-Kompass",
       "reason": "in Entwicklung"
+    }
+  ],
+  "salesPreview": [
+    {
+      "id": "sales-0",
+      "name": "Persönlicher Inner Code",
+      "url": "https://code.innercodesystems.com/"
+    },
+    {
+      "id": "sales-1",
+      "name": "Transformationsmassage",
+      "url": "https://www.innercodesystems.com/transformationsmassage.html"
+    },
+    {
+      "id": "sales-2",
+      "name": "Termin buchen",
+      "url": "https://cal.com/innercodesystems/ics-transformationsmassage"
+    },
+    {
+      "id": "sales-3",
+      "name": "Goldenes Tor",
+      "url": "https://ics-goldenes-portal.pages.dev/"
+    },
+    {
+      "id": "sales-4",
+      "name": "Angebotswelt",
+      "url": "https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html"
+    },
+    {
+      "id": "sales-5",
+      "name": "Schnellsuche",
+      "url": "https://ics-entdecken.pages.dev/"
+    },
+    {
+      "id": "sales-6",
+      "name": "TRIBE TO TRIBE",
+      "url": "https://www.innercodesystems.com/tribe-to-tribe.html"
     }
   ]
 }
