@@ -839,7 +839,8 @@
       "canonicalUrl": null,
       "linkReview": "missing",
       "publicationEnabled": false,
-      "auditNote": "KI-LAB files v11–v14 and base found, noindex,nofollow; final release unconfirmed"
+      "auditNote": "KI-LAB files v11–v14 and base found, noindex,nofollow; final release unconfirmed",
+      "ownerAssessment": "Begonnen, finale Freigabe offen"
     },
     {
       "id": "ics-tiefenkompass",
@@ -861,7 +862,8 @@
       "canonicalUrl": null,
       "linkReview": "missing",
       "publicationEnabled": false,
-      "auditNote": "No independent implementation found in initial organization code search; compass panorama URL null."
+      "auditNote": "No independent implementation found in initial organization code search; compass panorama URL null.",
+      "ownerAssessment": "Vermutlich nur konzeptionell angeschnitten"
     },
     {
       "id": "ics-fragenkompass",
@@ -882,7 +884,8 @@
       "canonicalUrl": null,
       "linkReview": "missing",
       "publicationEnabled": false,
-      "auditNote": "No independent implementation found in initial organization code search; compass panorama URL null."
+      "auditNote": "No independent implementation found in initial organization code search; compass panorama URL null.",
+      "ownerAssessment": "Vermutlich nicht fertig"
     },
     {
       "id": "wort-metaphernkompass",
@@ -991,7 +994,43 @@
         "ruhe"
       ],
       "publicationEnabled": false,
-      "linkReview": "unverified"
+      "linkReview": "unverified",
+      "ownerAssessment": "Vorhanden laut Peter"
+    },
+    {
+      "id": "99-inner-codes",
+      "name": "99 Inner Codes",
+      "status": "embedded-unverified",
+      "ownerAssessment": "Buch und interaktive Version innerhalb der ICS App laut Peter; kein separater Einstieg erforderlich.",
+      "sources": [
+        "owner-assessment"
+      ],
+      "candidateUrls": [],
+      "canonicalUrl": null,
+      "descriptions": [],
+      "keywords": [
+        "buch",
+        "innere codes"
+      ],
+      "publicationEnabled": false,
+      "linkReview": "missing"
+    },
+    {
+      "id": "ics-veraenderungs-coach",
+      "name": "ICS Veränderungs-Coach",
+      "status": "implementation-unconfirmed",
+      "ownerAssessment": "Laut Peter vermutlich noch nicht umgesetzt.",
+      "sources": [
+        "owner-assessment"
+      ],
+      "candidateUrls": [],
+      "canonicalUrl": null,
+      "descriptions": [],
+      "keywords": [
+        "veränderung"
+      ],
+      "publicationEnabled": false,
+      "linkReview": "missing"
     }
   ],
   "excluded": [
