@@ -1,0 +1,21 @@
+name: Validate ICS master preview
+on:
+  workflow_dispatch:
+  push:
+    branches: [ics-master-verzeichnis-v1]
+    paths: ['ics-master-catalog.json','ics-master-preview-export.mjs','ics-master-build-preview.mjs','.github/workflows/ics-master-preview.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node ics-master-build-preview.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ics-public-preview
+          path: ics-master-public-preview.json
