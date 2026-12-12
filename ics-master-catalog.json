@@ -820,11 +820,13 @@
     {
       "id": "klarheits-kompass",
       "name": "Klarheits-Kompass",
-      "status": "review",
+      "status": "test-versions-found",
       "sources": [
         "kompasswelt"
       ],
-      "candidateUrls": [],
+      "candidateUrls": [
+        "https://www.innercodesystems.com/ki-lab-v14.html"
+      ],
       "descriptions": [
         "Wenn deine Gedanken kreisen: Finde Orientierung und nähere dich deinem nächsten Schritt."
       ],
@@ -836,12 +838,13 @@
       ],
       "canonicalUrl": null,
       "linkReview": "missing",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "auditNote": "KI-LAB files v11–v14 and base found, noindex,nofollow; final release unconfirmed"
     },
     {
       "id": "ics-tiefenkompass",
       "name": "ICS Tiefenkompass",
-      "status": "review",
+      "status": "implementation-unconfirmed",
       "sources": [
         "kompasswelt"
       ],
@@ -857,12 +860,13 @@
       ],
       "canonicalUrl": null,
       "linkReview": "missing",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "auditNote": "No independent implementation found in initial organization code search; compass panorama URL null."
     },
     {
       "id": "ics-fragenkompass",
       "name": "ICS Fragenkompass",
-      "status": "review",
+      "status": "implementation-unconfirmed",
       "sources": [
         "kompasswelt"
       ],
@@ -877,7 +881,8 @@
       ],
       "canonicalUrl": null,
       "linkReview": "missing",
-      "publicationEnabled": false
+      "publicationEnabled": false,
+      "auditNote": "No independent implementation found in initial organization code search; compass panorama URL null."
     },
     {
       "id": "wort-metaphernkompass",
@@ -963,6 +968,30 @@
       "canonicalUrl": null,
       "linkReview": "unverified",
       "publicationEnabled": false
+    },
+    {
+      "id": "ics-gefuehls-code",
+      "name": "4-Minuten Gefühls-Code",
+      "status": "implementation-found",
+      "sources": [
+        "meditations-bibliothek",
+        "github"
+      ],
+      "candidateUrls": [
+        "https://www.innercodesystems.com/ics-gefuehls-code.html"
+      ],
+      "canonicalUrl": null,
+      "descriptions": [
+        "21-Tage-Übung mit persönlichem Gefühlstext und Vier-Minuten-Timer"
+      ],
+      "keywords": [
+        "gefühle",
+        "meditation",
+        "visualisierung",
+        "ruhe"
+      ],
+      "publicationEnabled": false,
+      "linkReview": "unverified"
     }
   ],
   "excluded": [
