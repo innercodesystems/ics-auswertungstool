@@ -70,6 +70,35 @@
     .ics-home-hero .ics-photo::after,
     .ics-home-hero .ics-person-card{display:none;}
 
+    /* Persönliche Seite: unterhalb des Gründerporträts */
+    .ics-founder-panel{
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+      background:#201c17;
+    }
+    .ics-founder-panel .ics-photo{flex:1}
+    .ics-founder-about{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:48px;
+      padding:12px 20px;
+      border-top:1px solid rgba(212,160,58,.38);
+      color:#efce87;
+      background:#201c17;
+      text-align:center;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:700;
+    }
+    .ics-founder-about:hover,
+    .ics-founder-about:focus-visible{
+      color:#fff3d4;
+      background:#352a1b;
+      text-decoration:underline;
+    }
+
     /* HEADER */
 
     .ics-topbar{
@@ -1153,6 +1182,7 @@ html[data-ics-theme="dark"] .ics-page article:is([style*="background:#eaf0e9"],[
 
         </div>
 
+        <div class="ics-founder-panel">
         <div class="ics-photo">
 
           <div class="ics-person-card">
@@ -1168,6 +1198,8 @@ html[data-ics-theme="dark"] .ics-page article:is([style*="background:#eaf0e9"],[
 
           </div>
 
+        </div>
+          <a class="ics-founder-about" href="ueber-mich.html">Mehr über mich →</a>
         </div>
 
       </div>
