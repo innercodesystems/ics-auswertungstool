@@ -70,8 +70,9 @@
     .ics-home-hero .ics-photo::after,
     .ics-home-hero .ics-person-card{display:none;}
 
-    /* Persönliche Seite: unterhalb des Gründerporträts */
+    /* Persönliche Seite: gut sichtbarer Link unten im Gründerporträt */
     .ics-founder-panel{
+      position:relative;
       display:flex;
       flex-direction:column;
       min-width:0;
@@ -79,24 +80,36 @@
     }
     .ics-founder-panel .ics-photo{flex:1}
     .ics-founder-about{
-      display:flex;
+      position:absolute;
+      z-index:3;
+      bottom:16px;
+      left:50%;
+      transform:translateX(-50%);
+      display:inline-flex;
       align-items:center;
       justify-content:center;
+      width:max-content;
+      max-width:calc(100% - 32px);
       min-height:48px;
-      padding:12px 20px;
-      border-top:1px solid rgba(212,160,58,.38);
-      color:#efce87;
-      background:#201c17;
+      padding:12px 24px;
+      border:1px solid #f0cc79;
+      border-radius:999px;
+      color:#21190e;
+      background:#d4a03a;
+      box-shadow:0 4px 16px rgba(0,0,0,.30);
       text-align:center;
       text-decoration:none;
-      font-size:14px;
+      font-size:15px;
       font-weight:700;
     }
     .ics-founder-about:hover,
     .ics-founder-about:focus-visible{
-      color:#fff3d4;
-      background:#352a1b;
-      text-decoration:underline;
+      color:#21190e;
+      background:#efce87;
+    }
+    .ics-founder-about:focus-visible{
+      outline:3px solid #fffdf8;
+      outline-offset:3px;
     }
 
     /* HEADER */
