@@ -21,7 +21,7 @@
 .cloud-settings .syncbox{display:block;width:100%;grid-column:auto;min-width:0;margin:8px 0 0}
 .cloud-settings:not([open]) .syncbox{display:none}
 @media(max-width:520px){.cloud-settings summary{grid-template-columns:minmax(0,1fr) max-content;grid-template-areas:"title settings" "status status";gap:5px 10px}.cloud-settings summary .cloud-state{text-align:left}.cloud-strip{padding:9px 12px}}
-</style></head><body><div class="cloud-top"><div class="cloud-strip"><details class="cloud-settings" id="cloudSettings"><summary aria-label="Cloud-Einstellungen öffnen oder schließen"><strong>☁️ ICS Cloud</strong><span id="cloudCompactStatus" class="cloud-state" role="status" aria-live="polite">Verbindung wird geprüft …</span><span class="cloud-settings-label">⚙ Einstellungen</span></summary><section class="syncbox" aria-label="Cloud-Synchronisierung"><h2>☁️ ICS Cloud-Synchronisierung V3.4</h2><p>Cloud-Schlüssel: Auf Wunsch auf diesem Gerät merken. Der Schlüssel wird nicht in GitHub gespeichert.</p><input id="syncSecret" type="password" autocomplete="off" placeholder="SYNC_SECRET eingeben"><label style="display:block;font-size:13px;margin-top:9px"><input id="rememberSecret" type="checkbox" style="width:auto"> Schlüssel auf diesem Gerät merken (nur auf privaten Geräten)</label><p class="muted">Hinweis: Bei „merken“ wird der Schlüssel im Browserspeicher abgelegt. Andere Personen mit Zugriff auf dieses Gerät/Browserprofil könnten ihn auslesen. Nicht auf gemeinsam genutzten Geräten verwenden.</p><div class="syncbuttons"><button class="btn" id="syncConnect" type="button">Verbinden & Cloud prüfen</button><button class="btn" id="syncUpload" type="button">Meine Daten in Cloud speichern</button><button class="btn" id="syncDownload" type="button">Cloud-Daten auf dieses Gerät holen</button></div><div class="syncstatus" id="syncStatus" role="status">Noch nicht verbunden. Die bisherigen lokalen Daten bleiben erhalten.</div><p><strong>Erster Start:</strong> Auf dem PC mit den vollständigen Daten zuerst „Cloud prüfen“, dann „Meine Daten in Cloud speichern“. Auf dem S26 anschließend „Cloud-Daten auf dieses Gerät holen“. Vor dem Übertragen empfiehlt sich eine JSON-Sicherung.</p><div style="border-top:1px solid #dfc58b;margin-top:12px;padding-top:12px"><strong>🔄 Automatischer Abgleich V3.4 (Testbetrieb)</strong><p>Startet nach erfolgreicher Verbindung automatisch und prüft alle 20 Sekunden, solange die Seite geöffnet ist. Bei unterschiedlichen Datenständen bleibt die Automatik zum Schutz angehalten.</p><div class="syncbuttons"><button class="btn" id="autoStart" type="button">Automatik einschalten</button><button class="btn" id="autoStop" type="button">Automatik stoppen</button></div><div class="syncstatus" id="autoStatus">Automatik ausgeschaltet.</div></div></section></details></div></div><main class="wrap"><header class="hero"><div class="topline"><div class="eyebrow">INNER CODE SYSTEMS</div><button id="theme" class="theme" type="button" aria-label="Hell/Dunkel umschalten" aria-pressed="false">☾ Dunkel</button></div><h1>Meine Zentrale</h1><p>Dein innerer Code. Deine Richtung.</p></header><section class="searchbox" aria-label="Schnellsuche"><label for="quickSearch">Schnellsuche</label><div class="searchwrap"><span aria-hidden="true">⌕</span><input id="quickSearch" type="search" autocomplete="off" placeholder="Klarheit, Stress, Gmail, Werte …"><button id="clearSearch" type="button" aria-label="Suche leeren" hidden>×</button></div><div class="quickfilters"><button id="allFilter" class="filter on" type="button" aria-pressed="true">Alle</button><button id="personalFilter" class="filter" type="button" aria-pressed="false">Meine Links</button><button id="icsFilter" class="filter" type="button" aria-pressed="false">ICS Tools</button></div><div id="searchResults" hidden><p id="searchCount" class="muted" aria-live="polite"></p><div id="searchTiles" class="quickgrid"></div></div></section><section><div class="head"><h2>Meine Favoriten</h2><button class="btn" id="editFav">Bearbeiten</button></div><div id="favorites" class="favgrid"></div></section><section><div class="head"><h2>Mein Tag</h2><button class="btn" id="resetDay">Neuer Tag</button></div><div class="day"><small id="today"></small><div id="tasks"></div><p class="muted">Deine Top 3 werden lokal gespeichert und bei aktivem Abgleich mit der Cloud synchronisiert.</p><a class="btn" href="https://calendar.google.com/" target="_blank" rel="noopener">Kalender öffnen ↗</a></div></section><section><div class="head"><h2>Meine Bereiche</h2><button class="btn" id="addLink">+ Link</button></div><div id="areas" class="areas"></div><div id="panel" class="panel hidden"></div></section><section id="icsSales"><div class="head"><h2>🔗 Verkaufs- &amp; Linkzentrale</h2></div><details class="day"><summary style="cursor:pointer;font-weight:650">Direktlinks für Social Media</summary><p class="muted">Angebot auswählen, Link kopieren und in deinen Beitrag einfügen.</p><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://code.innercodesystems.com/" target="_blank" rel="noopener noreferrer">Persönlicher Inner Code ↗</a><button type="button" class="btn" data-sales-url="https://code.innercodesystems.com/">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://www.innercodesystems.com/transformationsmassage.html" target="_blank" rel="noopener noreferrer">Transformationsmassage ↗</a><button type="button" class="btn" data-sales-url="https://www.innercodesystems.com/transformationsmassage.html">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://cal.com/innercodesystems/ics-transformationsmassage" target="_blank" rel="noopener noreferrer">Termin buchen ↗</a><button type="button" class="btn" data-sales-url="https://cal.com/innercodesystems/ics-transformationsmassage">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://ics-goldenes-portal.pages.dev/" target="_blank" rel="noopener noreferrer">Goldenes Tor ↗</a><button type="button" class="btn" data-sales-url="https://ics-goldenes-portal.pages.dev/">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html" target="_blank" rel="noopener noreferrer">Angebotswelt ↗</a><button type="button" class="btn" data-sales-url="https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://ics-entdecken.pages.dev/" target="_blank" rel="noopener noreferrer">Schnellsuche ↗</a><button type="button" class="btn" data-sales-url="https://ics-entdecken.pages.dev/">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://www.innercodesystems.com/tribe-to-tribe.html" target="_blank" rel="noopener noreferrer">TRIBE TO TRIBE ↗</a><button type="button" class="btn" data-sales-url="https://www.innercodesystems.com/tribe-to-tribe.html">Kopieren</button></div><p role="status" id="icsSalesStatus" class="muted"></p></details></section><p class="footer">Verstehen. Spüren. Handeln.</p><p class="muted">V3.4 · Cloud-Abgleich bei geöffneter Seite. Bitte regelmäßig eine JSON-Sicherung exportieren.</p><button class="btn" id="export">Sicherung exportieren</button> <button class="btn" id="import">Sicherung importieren</button><input id="importFile" type="file" accept="application/json" class="hidden"></main><dialog id="editor"><form method="dialog" id="editForm"><h3 id="editTitle">Link bearbeiten</h3><label for="name">Name</label><input id="name" maxlength="45" required><label for="url">Internetadresse (https://)</label><input id="url" type="url" placeholder="https://..." required><label for="icon">Symbol (Emoji)</label><input id="icon" maxlength="5" placeholder="🔗"><label for="category">Bereich</label><select id="category"></select><label><input id="favorite" type="checkbox" style="width:auto"> In Favoriten anzeigen</label><menu><button class="btn" value="cancel">Abbrechen</button><button class="btn primary" id="save" value="save">Speichern</button></menu></form></dialog><div id="toast" role="status"></div><script>
+</style></head><body><div class="cloud-top"><div class="cloud-strip"><details class="cloud-settings" id="cloudSettings"><summary aria-label="Cloud-Einstellungen öffnen oder schließen"><strong>☁️ ICS Cloud</strong><span id="cloudCompactStatus" class="cloud-state" role="status" aria-live="polite">Verbindung wird geprüft …</span><span class="cloud-settings-label">⚙ Einstellungen</span></summary><section class="syncbox" aria-label="Cloud-Synchronisierung"><h2>☁️ ICS Cloud-Synchronisierung V3.4</h2><p>Cloud-Schlüssel: Auf Wunsch auf diesem Gerät merken. Der Schlüssel wird nicht in GitHub gespeichert.</p><input id="syncSecret" type="password" autocomplete="off" placeholder="SYNC_SECRET eingeben"><label style="display:block;font-size:13px;margin-top:9px"><input id="rememberSecret" type="checkbox" style="width:auto"> Schlüssel auf diesem Gerät merken (nur auf privaten Geräten)</label><p class="muted">Hinweis: Bei „merken“ wird der Schlüssel im Browserspeicher abgelegt. Andere Personen mit Zugriff auf dieses Gerät/Browserprofil könnten ihn auslesen. Nicht auf gemeinsam genutzten Geräten verwenden.</p><div class="syncbuttons"><button class="btn" id="syncConnect" type="button">Verbinden & Cloud prüfen</button><button class="btn" id="syncUpload" type="button">Meine Daten in Cloud speichern</button><button class="btn" id="syncDownload" type="button">Cloud-Daten auf dieses Gerät holen</button></div><div class="syncstatus" id="syncStatus" role="status">Noch nicht verbunden. Die bisherigen lokalen Daten bleiben erhalten.</div><p><strong>Erster Start:</strong> Auf dem PC mit den vollständigen Daten zuerst „Cloud prüfen“, dann „Meine Daten in Cloud speichern“. Auf dem S26 anschließend „Cloud-Daten auf dieses Gerät holen“. Vor dem Übertragen empfiehlt sich eine JSON-Sicherung.</p><div style="border-top:1px solid #dfc58b;margin-top:12px;padding-top:12px"><strong>🔄 Automatischer Abgleich V3.4</strong><p>Merkt sich den letzten gemeinsamen Datenstand. Beim erneuten Öffnen und alle 20 Sekunden werden Änderungen eines Geräts automatisch abgeglichen. Nur bei gleichzeitigen Änderungen oder fehlendem gemeinsamen Stand pausiert die Automatik zum Schutz deiner Daten.</p><div class="syncbuttons"><button class="btn" id="autoStart" type="button">Automatik einschalten</button><button class="btn" id="autoStop" type="button">Automatik stoppen</button></div><div class="syncstatus" id="autoStatus">Automatik ausgeschaltet.</div></div></section></details></div></div><main class="wrap"><header class="hero"><div class="topline"><div class="eyebrow">INNER CODE SYSTEMS</div><button id="theme" class="theme" type="button" aria-label="Hell/Dunkel umschalten" aria-pressed="false">☾ Dunkel</button></div><h1>Meine Zentrale</h1><p>Dein innerer Code. Deine Richtung.</p></header><section class="searchbox" aria-label="Schnellsuche"><label for="quickSearch">Schnellsuche</label><div class="searchwrap"><span aria-hidden="true">⌕</span><input id="quickSearch" type="search" autocomplete="off" placeholder="Klarheit, Stress, Gmail, Werte …"><button id="clearSearch" type="button" aria-label="Suche leeren" hidden>×</button></div><div class="quickfilters"><button id="allFilter" class="filter on" type="button" aria-pressed="true">Alle</button><button id="personalFilter" class="filter" type="button" aria-pressed="false">Meine Links</button><button id="icsFilter" class="filter" type="button" aria-pressed="false">ICS Tools</button></div><div id="searchResults" hidden><p id="searchCount" class="muted" aria-live="polite"></p><div id="searchTiles" class="quickgrid"></div></div></section><section><div class="head"><h2>Meine Favoriten</h2><button class="btn" id="editFav">Bearbeiten</button></div><div id="favorites" class="favgrid"></div></section><section><div class="head"><h2>Mein Tag</h2><button class="btn" id="resetDay">Neuer Tag</button></div><div class="day"><small id="today"></small><div id="tasks"></div><p class="muted">Deine Top 3 werden lokal gespeichert und bei aktivem Abgleich mit der Cloud synchronisiert.</p><a class="btn" href="https://calendar.google.com/" target="_blank" rel="noopener">Kalender öffnen ↗</a></div></section><section><div class="head"><h2>Meine Bereiche</h2><button class="btn" id="addLink">+ Link</button></div><div id="areas" class="areas"></div><div id="panel" class="panel hidden"></div></section><section id="icsSales"><div class="head"><h2>🔗 Verkaufs- &amp; Linkzentrale</h2></div><details class="day"><summary style="cursor:pointer;font-weight:650">Direktlinks für Social Media</summary><p class="muted">Angebot auswählen, Link kopieren und in deinen Beitrag einfügen.</p><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://code.innercodesystems.com/" target="_blank" rel="noopener noreferrer">Persönlicher Inner Code ↗</a><button type="button" class="btn" data-sales-url="https://code.innercodesystems.com/">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://www.innercodesystems.com/transformationsmassage.html" target="_blank" rel="noopener noreferrer">Transformationsmassage ↗</a><button type="button" class="btn" data-sales-url="https://www.innercodesystems.com/transformationsmassage.html">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://cal.com/innercodesystems/ics-transformationsmassage" target="_blank" rel="noopener noreferrer">Termin buchen ↗</a><button type="button" class="btn" data-sales-url="https://cal.com/innercodesystems/ics-transformationsmassage">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://ics-goldenes-portal.pages.dev/" target="_blank" rel="noopener noreferrer">Goldenes Tor ↗</a><button type="button" class="btn" data-sales-url="https://ics-goldenes-portal.pages.dev/">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html" target="_blank" rel="noopener noreferrer">Angebotswelt ↗</a><button type="button" class="btn" data-sales-url="https://ics-goldenes-portal.pages.dev/ics-angebotswelt-v1.html">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://ics-entdecken.pages.dev/" target="_blank" rel="noopener noreferrer">Schnellsuche ↗</a><button type="button" class="btn" data-sales-url="https://ics-entdecken.pages.dev/">Kopieren</button></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #d8c9ae;padding:10px 0"><a style="flex:1;min-width:140px;color:inherit" href="https://www.innercodesystems.com/tribe-to-tribe.html" target="_blank" rel="noopener noreferrer">TRIBE TO TRIBE ↗</a><button type="button" class="btn" data-sales-url="https://www.innercodesystems.com/tribe-to-tribe.html">Kopieren</button></div><p role="status" id="icsSalesStatus" class="muted"></p></details></section><p class="footer">Verstehen. Spüren. Handeln.</p><p class="muted">V3.4 · Cloud-Abgleich bei geöffneter Seite. Bitte regelmäßig eine JSON-Sicherung exportieren.</p><button class="btn" id="export">Sicherung exportieren</button> <button class="btn" id="import">Sicherung importieren</button><input id="importFile" type="file" accept="application/json" class="hidden"></main><dialog id="editor"><form method="dialog" id="editForm"><h3 id="editTitle">Link bearbeiten</h3><label for="name">Name</label><input id="name" maxlength="45" required><label for="url">Internetadresse (https://)</label><input id="url" type="url" placeholder="https://..." required><label for="icon">Symbol (Emoji)</label><input id="icon" maxlength="5" placeholder="🔗"><label for="category">Bereich</label><select id="category"></select><label><input id="favorite" type="checkbox" style="width:auto"> In Favoriten anzeigen</label><menu><button class="btn" value="cancel">Abbrechen</button><button class="btn primary" id="save" value="save">Speichern</button></menu></form></dialog><div id="toast" role="status"></div><script>
 'use strict';
 const C=[['business','ICS Business','💼','Kunden & Buchungen'],['tools','KI & Werkzeuge','🧠','Mentor & Kompasse'],['learning','Meine Akademie','🎓','Ausbildung · Wissen · Entwicklung'],['life','Mein Leben','❤️','Routinen & Impulse'],['files','Dokumente','📁','Dateien & Ablage'],['admin','Verwaltung','⚙️','Zugänge & Einstellungen']];
 const defaults=[
@@ -42,97 +42,124 @@ $('export').onclick=()=>{let data=JSON.stringify({version:2,links,tasks},null,2)
 (()=>{
 'use strict';
 const API='https://ics-kommando-sync.peter-wicklein.workers.dev/api/sync';
-const secretInput=document.getElementById('syncSecret'),status=document.getElementById('syncStatus');
-let secret=sessionStorage.getItem('ics-v3-secret')||localStorage.getItem('ics-v3-remembered-secret')||'';
-const remember=document.getElementById('rememberSecret');remember.checked=!!localStorage.getItem('ics-v3-remembered-secret');
-secretInput.value=secret;
-const say=s=>status.textContent=s;
-const payload=()=>({version:3,links,tasks,updatedAt:new Date().toISOString()});
-async function req(method,body){
- if(!secret)throw Error('Bitte zuerst den Cloud-Schlüssel eingeben und verbinden.');
- const r=await fetch(API,{method,headers:{'Authorization':'Bearer '+secret,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
- let j=await r.json().catch(()=>({}));
- if(!r.ok)throw Error('Cloud-Fehler '+r.status+': '+(j.error||'Unbekannt'));
- return j;
+const BASE='ics-v34-sync-baseline-v1',GUARD='ics-v34-sync-last-upload-v1',PAUSED='ics-v34-sync-manual-pause';
+const secretInput=$('syncSecret'),remember=$('rememberSecret'),connection=$('syncStatus'),out=$('autoStatus');
+const say=t=>connection.textContent=t,status=t=>out.textContent=t;
+const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
+const sig=x=>JSON.stringify(canonical({links:x.links,tasks:x.tasks}));
+const snapshot=x=>JSON.parse(JSON.stringify({links:x.links,tasks:x.tasks}));
+const load=(k)=>{try{return localStorage.getItem(k)}catch{return null}};
+const store=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const erase=k=>{try{localStorage.removeItem(k)}catch{}};
+const parse=k=>{try{return JSON.parse(load(k))}catch{return null}};
+function validRemote(d){return d&&Array.isArray(d.links)&&Array.isArray(d.tasks)&&d.tasks.length===3&&d.tasks.every(t=>t&&typeof t.text==='string'&&typeof t.done==='boolean')&&d.links.every(l=>l&&typeof l.id==='string'&&l.name&&valid(l.url)&&C.some(c=>c[0]===l.category))&&new Set(d.links.map(l=>l.id)).size===d.links.length}
+function updateView(){renderFav();renderTasks();renderPanel()}
+function current(){return {links,tasks}}
+function refreshLocal(){
+ // Installed app and ordinary tabs share the same origin. Read their latest stored values.
+ const l=parse(key),t=parse(taskKey),candidate={links:Array.isArray(l)?l:links,tasks:Array.isArray(t)?t:tasks};
+ if(validRemote(candidate)&&sig(candidate)!==sig(current())){links=candidate.links;tasks=candidate.tasks;updateView()}
+ return current();
 }
-document.getElementById('syncConnect').onclick=async()=>{
- secret=secretInput.value.trim();if(!secret){say('Bitte SYNC_SECRET eingeben.');return}
- try{const x=await req('GET');sessionStorage.setItem('ics-v3-secret',secret);if(remember.checked)localStorage.setItem('ics-v3-remembered-secret',secret);else localStorage.removeItem('ics-v3-remembered-secret');say(x.data?'Verbunden. Cloud-Daten vorhanden. Noch nichts überschrieben.':'Verbunden. Cloud ist noch leer. Noch nichts überschrieben.')}
- catch(e){secret='';sessionStorage.removeItem('ics-v3-secret');localStorage.removeItem('ics-v3-remembered-secret');say(e.message)}
-};
-document.getElementById('syncUpload').onclick=async()=>{
- if(!secret){say('Bitte zuerst verbinden.');return}
- try{
- const remote=(await req('GET')).data;
- if(remote&&!confirm('Cloud enthält bereits Daten. Wirklich durch die Daten DIESES Geräts ersetzen?'))return;
- if(!remote&&!confirm('Lokale Links und Tagesprioritäten erstmals in die Cloud speichern?'))return;
- await req('PUT',payload());say('Daten in Cloud gespeichert. Automatik wird geprüft.');document.getElementById('autoStart').click();
- }catch(e){say(e.message)}
-};
-document.getElementById('syncDownload').onclick=async()=>{
- if(!secret){say('Bitte zuerst verbinden.');return}
- try{
- const remote=(await req('GET')).data;
- if(!remote){say('Cloud ist noch leer. Erst vom PC hochladen.');return}
- if(!Array.isArray(remote.links)||!Array.isArray(remote.tasks)||remote.tasks.length!==3||!remote.links.every(l=>l.id&&l.name&&valid(l.url)&&C.some(c=>c[0]===l.category)))throw Error('Cloud-Daten haben ein ungültiges Format.');
- if(!confirm('Lokale Links und Tagesprioritäten dieses Geräts durch die Cloud-Daten ersetzen?'))return;
- links=remote.links;tasks=remote.tasks;persist();persistTasks();renderFav();renderTasks();renderPanel();say('Cloud-Daten erfolgreich übernommen. Automatik wird geprüft.');document.getElementById('autoStart').click();
- }catch(e){say(e.message)}
-};
-if(secret){req('GET').then(()=>{say('✓ Automatisch verbunden.');document.getElementById('autoStart').click()}).catch(e=>{say('⚠️ Verbindung: '+e.message);sessionStorage.removeItem('ics-v3-secret');localStorage.removeItem('ics-v3-remembered-secret')})}
-remember.addEventListener('change',()=>{if(remember.checked&&secret)localStorage.setItem('ics-v3-remembered-secret',secret);else localStorage.removeItem('ics-v3-remembered-secret')});
-})();
-</script><script>
-(()=>{
-'use strict';
-const api='https://ics-kommando-sync.peter-wicklein.workers.dev/api/sync';
-const out=document.getElementById('autoStatus');
-const sig=x=>JSON.stringify({links:x.links,tasks:x.tasks});
-const local=()=>({links,tasks});
-let timer=null,busy=false,baseline=null,enabled=false;
-const status=t=>out.textContent=t;
+function acceptRemote(remote){
+ if(!validRemote(remote))throw Error('Cloud-Daten haben ein ungültiges Format.');
+ links=snapshot(remote).links;tasks=snapshot(remote).tasks;persist();persistTasks();updateView();
+}
+let secret=sessionStorage.getItem('ics-v3-secret')||load('ics-v3-remembered-secret')||'';
+let baseline=load(BASE),guard=parse(GUARD),enabled=false,busy=false,timer=null,storageTimer=null;
+remember.checked=!!load('ics-v3-remembered-secret');secretInput.value=secret;
+function rememberKey(){sessionStorage.setItem('ics-v3-secret',secret);if(remember.checked)store('ics-v3-remembered-secret',secret);else erase('ics-v3-remembered-secret')}
+function setBaseline(s){baseline=s;store(BASE,s)}
+function readBaseline(){return load(BASE)||baseline}
+function setGuard(g){guard=g;if(g)store(GUARD,JSON.stringify(g));else erase(GUARD)}
+function halt(msg){enabled=false;clearInterval(timer);timer=null;status(msg+' Automatik gestoppt.')}
+function ensureTimer(){enabled=true;if(!timer)timer=setInterval(tick,20000)}
 async function cloud(method,data){
- const secret=sessionStorage.getItem('ics-v3-secret')||localStorage.getItem('ics-v3-remembered-secret');
  if(!secret)throw Error('Bitte zuerst oben „Verbinden & Cloud prüfen“ verwenden.');
- const response=await fetch(api,{method,headers:{Authorization:'Bearer '+secret,...(data?{'Content-Type':'application/json'}:{})},...(data?{body:JSON.stringify(data)}:{})});
- const json=await response.json();
- if(!response.ok)throw Error('Cloud '+response.status+': '+(json.error||'Fehler'));
- return json;
+ const r=await fetch(API,{method,headers:{Authorization:'Bearer '+secret,...(data?{'Content-Type':'application/json'}:{})},...(data?{body:JSON.stringify(data)}:{})});
+ const j=await r.json().catch(()=>({}));if(!r.ok){const e=Error('Cloud-Fehler '+r.status+': '+(j.error||'Unbekannt'));e.httpStatus=r.status;throw e}return j;
 }
-function validRemote(d){return d&&Array.isArray(d.links)&&Array.isArray(d.tasks)&&d.tasks.length===3&&d.links.every(l=>l.id&&l.name&&valid(l.url)&&C.some(c=>c[0]===l.category))}
-function halt(msg){enabled=false;clearInterval(timer);timer=null;status(msg+' Automatik gestoppt.');}
+function failed(e){
+ if(e.httpStatus===401||e.httpStatus===403){halt('⚠️ '+e.message+' Bitte erneut verbinden.');return}
+ if(enabled)status('⚠️ '+e.message+' Neuer Versuch beim nächsten Abgleich.');
+ else status('⚠️ '+e.message);
+}
+function payload(x){return {version:3,links:x.links,tasks:x.tasks,updatedAt:new Date().toISOString()}}
+const clock=()=>new Date().toLocaleTimeString('de-DE');
+async function reconcile(remote){
+ if(!validRemote(remote)){halt('⚠️ Cloud-Daten fehlen oder sind ungültig. Bitte Sicherung prüfen.');return}
+ const rs=sig(remote),ls=sig(refreshLocal()),base=readBaseline();guard=parse(GUARD)||guard;
+ if(rs===ls){setBaseline(rs);if(guard&&(rs!==guard.after||Date.now()-guard.at>120000))setGuard(null);status('✓ Synchron. Letzte Prüfung: '+clock());return}
+ if(!base){halt('⚠️ Noch kein gemeinsamer Abgleichstand gespeichert. Bitte eine Sicherung exportieren und den gewünschten Datenstand einmalig auswählen.');return}
+ // Cloudflare KV can return an earlier value immediately after a successful upload.
+ // Never replace a just-uploaded local snapshot with that previous cloud value automatically.
+ if(guard&&base===guard.after&&rs===guard.before){
+  if(Date.now()-guard.at<120000){status('Automatik aktiv. Warte auf Bestätigung des Cloud-Datenstands …');return}
+  halt('⚠️ Die Cloud meldet weiterhin den vorherigen Datenstand. Bitte Datenstände prüfen.');return;
+ }
+ if(rs!==base&&ls!==base){halt('⚠️ Änderungen auf beiden Geräten erkannt. Bitte zuerst eine JSON-Sicherung erstellen und manuell vergleichen.');return}
+ if(rs!==base){
+  // Local still equals the last shared version; remote is the only changed version.
+  if(sig(refreshLocal())!==ls)return;
+  acceptRemote(remote);setBaseline(rs);setGuard(null);status('✓ Änderungen aus Cloud übernommen: '+clock());return
+ }
+ const localCopy=snapshot(refreshLocal()),ls2=sig(localCopy);
+ if(ls2!==ls)return;
+ // Recheck cloud immediately before writing. Backend KV has no atomic compare-and-set.
+ const check=(await cloud('GET')).data;
+ if(!validRemote(check)||sig(check)!==base){halt('⚠️ Cloud wurde inzwischen geändert. Bitte Abgleich erneut starten.');return}
+ if(!enabled)return;
+ if(sig(refreshLocal())!==ls2)return;
+ await cloud('PUT',payload(localCopy));setBaseline(ls2);setGuard({before:base,after:ls2,at:Date.now()});status('✓ Änderungen in Cloud gespeichert: '+clock());
+}
 async function tick(){
  if(!enabled||busy||document.hidden)return;
- busy=true;
- try{
- const remote=(await cloud('GET')).data;
- if(!validRemote(remote))return halt('Cloud-Daten fehlen oder sind ungültig.');
- const rs=sig(remote),ls=sig(local());
- if(rs===ls){baseline=rs;status('✓ Synchron. Letzte Prüfung: '+new Date().toLocaleTimeString('de-DE'));return;}
- if(rs!==baseline&&ls!==baseline)return halt('⚠️ Änderungen auf beiden Geräten erkannt. Bitte zuerst eine JSON-Sicherung erstellen und manuell vergleichen.');
- if(rs!==baseline){
- links=remote.links;tasks=remote.tasks;persist();persistTasks();renderFav();renderTasks();renderPanel();baseline=rs;status('✓ Änderungen aus Cloud übernommen: '+new Date().toLocaleTimeString('de-DE'));return;
- }
- // Vor dem Schreiben erneut prüfen; KV bietet keine atomare Versionssperre.
- const check=(await cloud('GET')).data;
- if(!validRemote(check)||sig(check)!==baseline)return halt('⚠️ Cloud wurde inzwischen geändert.');
- await cloud('PUT',{version:3,links,tasks,updatedAt:new Date().toISOString()});
- baseline=ls;status('✓ Änderungen in Cloud gespeichert: '+new Date().toLocaleTimeString('de-DE'));
- }catch(e){halt('⚠️ '+e.message)}finally{busy=false}
+ busy=true;try{await reconcile((await cloud('GET')).data)}catch(e){failed(e)}finally{busy=false}
 }
-document.getElementById('autoStart').onclick=async()=>{
- if(enabled)return;
+function start(){erase(PAUSED);ensureTimer();status('Automatik aktiv. Prüfung alle 20 Sekunden.');void tick()}
+function beginManual(){if(busy){say('Ein Abgleich läuft gerade. Bitte kurz warten und erneut versuchen.');return false}busy=true;return true}
+$('autoStart').onclick=()=>{if(secret)start();else status('⚠️ Bitte zuerst verbinden.')};
+$('autoStop').onclick=()=>{store(PAUSED,'1');halt('Manuell beendet.')};
+$('syncConnect').onclick=async()=>{
+ if(!beginManual())return;
+ const prev=secret;secret=secretInput.value.trim();if(!secret){secret=prev;busy=false;say('Bitte SYNC_SECRET eingeben.');return}
  try{
- const remote=(await cloud('GET')).data;
- if(!validRemote(remote))return status('Cloud-Daten fehlen. Erst V3 manuell synchronisieren.');
- if(sig(remote)!==sig(local()))return status('⚠️ Datenstände unterschiedlich. Automatik pausiert. Bitte zuerst eine Sicherung exportieren und dann den gewünschten Datenstand manuell auswählen.');
- baseline=sig(remote);enabled=true;status('Automatik aktiv. Prüfung alle 20 Sekunden.');
- timer=setInterval(tick,20000);
- }catch(e){status('⚠️ '+e.message)}
+  const x=await cloud('GET');rememberKey();say(x.data?'Verbunden. Cloud-Daten vorhanden.':'Verbunden. Cloud ist noch leer.');
+  if(x.data){erase(PAUSED);ensureTimer();await reconcile(x.data)}
+ }catch(e){secret=prev;say(e.message);failed(e)}finally{busy=false}
 };
-document.getElementById('autoStop').onclick=()=>halt('Manuell beendet.');
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
-window.addEventListener('online',()=>tick());
+$('syncUpload').onclick=async()=>{
+ if(!secret){say('Bitte zuerst verbinden.');return}if(!beginManual())return;
+ try{
+  const remote=(await cloud('GET')).data;
+  if(remote&&!confirm('Cloud enthält bereits Daten. Wirklich durch die Daten DIESES Geräts ersetzen?'))return;
+  if(!remote&&!confirm('Lokale Links und Tagesprioritäten erstmals in die Cloud speichern?'))return;
+  const before=remote?sig(remote):null,localCopy=snapshot(refreshLocal()),ls=sig(localCopy);
+  const check=(await cloud('GET')).data;
+  if((check?sig(check):null)!==before){halt('⚠️ Cloud wurde inzwischen geändert. Bitte nochmals prüfen.');return}
+  if(sig(refreshLocal())!==ls){halt('⚠️ Lokale Daten wurden inzwischen geändert. Bitte nochmals prüfen.');return}
+  await cloud('PUT',payload(localCopy));setBaseline(ls);setGuard(before&&before!==ls?{before,after:ls,at:Date.now()}:null);erase(PAUSED);ensureTimer();say('Daten in Cloud gespeichert.');status('✓ Änderungen in Cloud gespeichert: '+clock());
+ }catch(e){say(e.message);failed(e)}finally{busy=false}
+};
+$('syncDownload').onclick=async()=>{
+ if(!secret){say('Bitte zuerst verbinden.');return}if(!beginManual())return;
+ try{
+  const remote=(await cloud('GET')).data;
+  if(!validRemote(remote)){say('Cloud-Daten fehlen oder haben ein ungültiges Format.');return}
+  if(!confirm('Lokale Links und Tagesprioritäten dieses Geräts durch die Cloud-Daten ersetzen?'))return;
+  acceptRemote(remote);setBaseline(sig(remote));setGuard(null);erase(PAUSED);ensureTimer();say('Cloud-Daten erfolgreich übernommen.');status('✓ Synchron. Letzte Prüfung: '+clock());
+ }catch(e){say(e.message);failed(e)}finally{busy=false}
+};
+remember.addEventListener('change',()=>{if(remember.checked&&secret)store('ics-v3-remembered-secret',secret);else erase('ics-v3-remembered-secret')});
+window.addEventListener('storage',e=>{if(e.key===key||e.key===taskKey){clearTimeout(storageTimer);storageTimer=setTimeout(()=>{if(!busy)refreshLocal()},60)}if(e.key===BASE&&e.newValue)baseline=e.newValue;if(e.key===GUARD)guard=parse(GUARD)});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshLocal();void tick()}});
+window.addEventListener('online',()=>{if(enabled)void tick()});
+if(secret){
+ busy=true;cloud('GET').then(async x=>{
+  say('✓ Automatisch verbunden.');if(load(PAUSED)==='1'){status('Automatik manuell ausgeschaltet.');return}
+  ensureTimer();await reconcile(x.data);
+ }).catch(e=>{say('⚠️ Verbindung: '+e.message);if(e.httpStatus!==401&&e.httpStatus!==403&&load(PAUSED)!=='1')ensureTimer();failed(e)}).finally(()=>busy=false)
+}
 })();
 </script><script>
 (()=>{
@@ -186,3 +213,4 @@ let dark=false;try{dark=localStorage.getItem('ics-kommando-v34-theme')==='dark'}
 build();
 })();
 </script></body></html>
+
