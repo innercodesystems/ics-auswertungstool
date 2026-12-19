@@ -1,0 +1,26 @@
+{
+  "id": "/kommandozentrale/ics-kommandozentrale-public-v1.html",
+  "name": "ICS – Meine Zentrale",
+  "short_name": "Meine Zentrale",
+  "description": "Deine persönlichen Links, Favoriten und Aufgaben – kostenlos.",
+  "lang": "de",
+  "start_url": "/kommandozentrale/ics-kommandozentrale-public-v1.html",
+  "scope": "/kommandozentrale/ics-kommandozentrale-public-v1.html",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "ics-public-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ics-public-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
