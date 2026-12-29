@@ -1,0 +1,17 @@
+#ics-muster {
+  box-sizing:border-box; max-width:1380px; margin:24px auto; overflow:hidden;
+  border:1px solid #aa8449; border-radius:20px; background:#191712; color:#fff8e9;
+  font:16px/1.55 system-ui,sans-serif; text-align:left;
+}
+#ics-muster img {display:block; width:100%; height:clamp(145px,22vw,310px); object-fit:cover; object-position:70% center}
+#ics-muster .muster-copy {padding:clamp(18px,4vw,44px)}
+#ics-muster small {font-size:12px; letter-spacing:.12em; font-weight:700; color:#ebc37d}
+#ics-muster h2 {font:normal clamp(30px,4vw,46px)/1.12 Georgia,serif; color:#fff3d9; margin:10px 0 16px}
+#ics-muster p {margin:8px 0; max-width:68ch; color:#f1e7d6; font:inherit}
+#ics-muster ul {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:6px 26px; padding:0 0 0 20px; margin:20px 0}
+#ics-muster li {list-style:disc; overflow-wrap:anywhere}
+#ics-muster li::marker {color:#ebc37d}
+#ics-muster .muster-buy {border-top:1px solid #645235; padding-top:14px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between}
+#ics-muster a {display:inline-block; padding:14px 20px; border-radius:12px; font-weight:700; text-align:center; text-decoration:none; background:linear-gradient(115deg,#f9dda1,#deb05e); color:#201708}
+#ics-muster a:hover {background:#ffe5ae}
+#ics-muster a:focus-visible {outline:3px solid white; outline-offset:4px}
