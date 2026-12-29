@@ -274,6 +274,19 @@ header{min-height:76px;padding:12px 34px;display:flex;align-items:center;justify
 html[data-ics-theme="light"] :is(.hero,.hero-side,.dark,.section.dark,.final,.quote){background:#fffdf8!important;color:#29251f!important;border-color:#d4a03a55}html[data-ics-theme="light"] :is(.hero,.hero-side,.dark,.section.dark,.final,.quote) :is(h1,h2,h3,h4,p,li){color:#29251f!important}html[data-ics-theme="light"] .dark .card{background:#fffdf8!important;color:#29251f!important}html[data-ics-theme="light"] .world.current{background:#f4e8cf!important;color:#29251f!important}html[data-ics-theme="dark"] :is(.hero,.hero-side,.dark,.final,.quote){background-color:#191714;color:#f2e9da}
 </style>
 <script src="./ics-site-theme.js"></script>
+<style>
+/* Kontrast der Akademie-Aktionen auf hellem und dunklem Grund */
+html[data-ics-theme="light"] .hero .btn-line {
+  color: #29251f;
+  border-color: #896322;
+}
+html[data-ics-theme="light"] :is(.card a, a.card .soon, .nav a[href="ics-akademie.html"], .mobile-menu .active, .nav a:hover, .mobile-menu a:hover) {
+  color: #80591d !important;
+}
+html[data-ics-theme="dark"] a.card .soon {
+  color: #d4a03a !important;
+}
+</style>
 </head>
 <body id="top">
 <div class="wrap">
