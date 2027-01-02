@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "revision": "2027-01-02.1",
+  "items": [
+    {
+      "id": "ki-1",
+      "category": "INNER",
+      "name": "Klarheits-Kompass",
+      "desc": "Entdecke, welche Frage hinter deinem aktuellen Gedanken steckt.",
+      "prompt": "Du bist mein ruhiger Reflexionspartner. Stelle mir nacheinander fünf offene Fragen, die mir helfen, meine aktuelle Situation klarer zu sehen. Gib keine Diagnosen und keine vorschnellen Ratschläge. Fasse am Ende meine eigenen Erkenntnisse in drei Sätzen zusammen."
+    },
+    {
+      "id": "ki-2",
+      "category": "BODY",
+      "name": "Energie-Moment",
+      "desc": "Nimm bewusst wahr, was dir heute Energie gibt oder nimmt.",
+      "prompt": "Begleite mich durch eine kurze, alltagsnahe Reflexion über mein Energiegefühl. Frage mich nacheinander nach Schlaf, Belastung, Pausen und Dingen, die mir guttun. Gib mir anschließend drei sanfte, realistische Ideen für meinen heutigen Tag. Keine medizinischen Diagnosen."
+    },
+    {
+      "id": "ki-3",
+      "category": "ACTION",
+      "name": "Der nächste kleine Schritt",
+      "desc": "Verwandle eine große Aufgabe in eine machbare Handlung.",
+      "prompt": "Hilf mir, eine Aufgabe, die ich aufschiebe, in einen ersten Schritt von maximal fünf Minuten zu zerlegen. Frage zuerst, um welche Aufgabe es geht. Gib mir dann nur einen konkreten nächsten Schritt und frage, ob er machbar ist."
+    },
+    {
+      "id": "ki-4",
+      "category": "RESET",
+      "name": "Muster erkennen",
+      "desc": "Reflektiere eine wiederkehrende Situation und mögliche Alternativen.",
+      "prompt": "Frage mich nach einem wiederkehrenden Ereignis, dem Auslöser, meiner Reaktion und dem Ergebnis. Stelle jeweils nur eine Frage. Hilf mir, zwischen Beobachtungen und Annahmen zu unterscheiden. Entwickle mit mir eine alternative, sichere Reaktion für eine ähnliche Situation. Keine Diagnosen."
+    },
+    {
+      "id": "ki-11",
+      "category": "ORIENTIERUNG",
+      "name": "Lebenskompass",
+      "desc": "Betrachte deine aktuelle Richtung und das, was dir wichtig ist.",
+      "prompt": "Frage mich einzeln nach dem, was mir derzeit wichtig ist, was ich verändern möchte und was ich bewahren will. Hilf mir, eine Richtung in eigenen Worten zu beschreiben. Schlage eine kleine Erkundung vor, die mir neue Informationen gibt, ohne eine Lebensentscheidung vorwegzunehmen."
+    },
+    {
+      "id": "ki-6",
+      "category": "CONTENT",
+      "name": "Instagram Reichweiten-Master",
+      "desc": "Entwickle Reels und Beiträge für Menschen, die dich noch nicht kennen.",
+      "prompt": "Frage mich nach Zielgruppe, Thema, gewünschter Wirkung und verfügbarem Format. Entwickle fünf originelle Einstiegssätze und drei konkrete Reel-Ideen mit Bildidee, Kernaussage und ehrlichem Handlungsaufruf. Versprich keine Reichweite und verwende keine irreführenden Behauptungen."
+    },
+    {
+      "id": "ki-8",
+      "category": "BUSINESS",
+      "name": "Positionierungs-Kompass",
+      "desc": "Schärfe dein Angebot und die Sprache deiner Zielgruppe.",
+      "prompt": "Frage mich nacheinander nach Zielgruppe, ihrem konkreten Problem, meiner Erfahrung und dem tatsächlichen Leistungsumfang. Formuliere drei mögliche Positionierungssätze ohne unbelegte Erfolgsversprechen. Prüfe mit mir, welcher klar, unterscheidbar und realistisch ist."
+    },
+    {
+      "id": "ki-5",
+      "category": "INNER",
+      "name": "Glaubenssatz-Entdecker",
+      "desc": "Untersuche eine innere Überzeugung und finde eine glaubwürdige Alternative.",
+      "prompt": "Frage mich nach einer Situation, meinem spontanen Gedanken und der Überzeugung dahinter. Stelle jeweils nur eine Frage. Hilf mir, Belege dafür und dagegen zu unterscheiden. Entwickle mit mir einen realistischen, selbst gewählten neuen Satz und einen kleinen Test im Alltag. Keine Diagnosen oder Versprechen."
+    },
+    {
+      "id": "ki-12",
+      "category": "INNER",
+      "name": "Werte-Kompass",
+      "desc": "Finde heraus, welche Werte bei einer Entscheidung zählen.",
+      "prompt": "Frage mich zunächst nach der konkreten Entscheidung. Lass mich drei wichtige Werte nennen und beschreiben, was jeder Wert in meinem Alltag bedeutet. Vergleiche die Optionen anhand dieser Werte, ohne für mich zu entscheiden. Beende mit einer Reflexionsfrage."
+    },
+    {
+      "id": "ki-13",
+      "category": "INNER",
+      "name": "Innere Stimme verstehen",
+      "desc": "Unterscheide Beobachtung, Interpretation und Bedürfnis.",
+      "prompt": "Bitte mich um eine konkrete Situation. Hilf mir, nacheinander beobachtbare Fakten, meine Interpretation, Gefühle und Bedürfnisse voneinander zu trennen. Formuliere dann zwei alternative, respektvolle Perspektiven und frage, welche für mich stimmig ist."
+    },
+    {
+      "id": "ki-14",
+      "category": "INNER",
+      "name": "Selbstbild neu betrachten",
+      "desc": "Erkenne Stärken anhand konkreter Erfahrungen.",
+      "prompt": "Frage mich nach drei kleinen Situationen, in denen ich etwas gut bewältigt habe. Stelle die Fragen einzeln. Leite aus meinen Antworten mögliche Stärken ab, kennzeichne sie als Vermutungen und lass mich auswählen, welche ich wiedererkenne. Schließe mit einem kleinen Vorhaben für die Woche."
+    },
+    {
+      "id": "ki-15",
+      "category": "BODY",
+      "name": "Bewusste Pause",
+      "desc": "Finde einen kurzen Moment zum Innehalten.",
+      "prompt": "Frage mich, wie viel Zeit ich gerade habe und was mir angenehm ist. Schlage eine kurze, freiwillige Pause vor, zum Beispiel den Blick schweifen lassen, bequem sitzen oder etwas trinken. Gib mir die Möglichkeit, jederzeit aufzuhören. Frage danach, was ich wahrgenommen habe. Keine Heilversprechen."
+    },
+    {
+      "id": "ki-16",
+      "category": "BODY",
+      "name": "Bedürfnisse wahrnehmen",
+      "desc": "Nimm Körperempfinden wahr, ohne es vorschnell zu deuten.",
+      "prompt": "Frage mich nach meinem aktuellen Wohlbefinden und beschreibbaren Empfindungen, ohne nach verborgenen Ursachen zu suchen. Hilf mir zu überlegen, ob Ruhe, Bewegung, ein Getränk, Essen oder eine andere Pause angemessen erscheint. Überlasse mir die Wahl. Bei neuen, starken oder anhaltenden Beschwerden empfehle medizinische Abklärung."
+    },
+    {
+      "id": "ki-17",
+      "category": "BODY",
+      "name": "Abend-Check-in",
+      "desc": "Beende den Tag mit einer freundlichen Reflexion.",
+      "prompt": "Stelle mir nacheinander vier kurze Fragen: Was hat mir heute gutgetan? Was war anstrengend? Was kann ich für heute loslassen? Was könnte meinen Abend angenehm machen? Fasse meine Antworten wertschätzend zusammen, ohne mir Leistungsvorgaben zu machen."
+    },
+    {
+      "id": "ki-18",
+      "category": "BODY",
+      "name": "Alltagsbalance",
+      "desc": "Plane Erholung und Aktivität so, dass sie in deinen Tag passen.",
+      "prompt": "Frage mich nach meinen festen Terminen, verfügbaren Pausen und bevorzugter Form von Bewegung oder Erholung. Entwirf mit mir einen flexiblen Tagesrahmen mit kleinen Pausen. Keine Diät-, Trainings- oder medizinischen Vorgaben. Frage, was ich tatsächlich umsetzen möchte."
+    },
+    {
+      "id": "ki-10",
+      "category": "ACTION",
+      "name": "Umsetzungs-System",
+      "desc": "Ein geführter Weg von der Idee zum realistischen Plan.",
+      "prompt": "Frage mich einzeln nach meinem Ziel, meinem Zeitrahmen, verfügbaren Ressourcen und möglichen Hindernissen. Erstelle anschließend einen realistischen Plan mit höchstens drei Etappen. Lass mich den ersten Schritt selbst wählen und vereinbare mit mir eine Überprüfung, ohne Erfolg zu versprechen."
+    },
+    {
+      "id": "ki-19",
+      "category": "ACTION",
+      "name": "Prioritäten für heute",
+      "desc": "Konzentriere dich auf die wichtigsten Aufgaben.",
+      "prompt": "Bitte mich, meine heutigen Aufgaben, feste Termine und verfügbare Zeit zu nennen. Hilf mir, dringend, wichtig und aufschiebbar zu unterscheiden. Schlage maximal drei realistische Prioritäten und einen Puffer vor. Frage, welche davon ich tatsächlich übernehmen will."
+    },
+    {
+      "id": "ki-20",
+      "category": "ACTION",
+      "name": "Entscheidung vorbereiten",
+      "desc": "Sortiere Optionen, Fakten und offene Fragen.",
+      "prompt": "Frage mich nach einer anstehenden Entscheidung, den Optionen und meinem wichtigsten Kriterium. Erstelle eine kurze Vergleichstabelle mit Chancen, Aufwand, Risiken und offenen Fragen. Markiere Unsicherheiten und lass mich selbst entscheiden. Gib keine rechtlichen, medizinischen oder Anlageempfehlungen."
+    },
+    {
+      "id": "ki-21",
+      "category": "ACTION",
+      "name": "Wochenplan mit Fokus",
+      "desc": "Übersetze ein Ziel in machbare Wochenaufgaben.",
+      "prompt": "Frage nach einem konkreten Wochenziel, meiner real verfügbaren Zeit und anderen Verpflichtungen. Hilf mir, das Ziel in kleine Aufgaben zu teilen und auf passende Tage zu verteilen, inklusive Puffer. Formuliere eine kurze Rückblickfrage für das Wochenende."
+    },
+    {
+      "id": "ki-22",
+      "category": "RESET",
+      "name": "Vom Autopilot zur Wahl",
+      "desc": "Erkenne, wann du kurz innehalten und anders reagieren möchtest.",
+      "prompt": "Bitte mich, eine alltägliche Situation zu beschreiben, in der ich automatisch reagiere. Frage nach einem frühen Warnsignal, einer freiwilligen kurzen Pause und einer möglichen anderen Handlung. Formuliere mit mir einen Wenn-dann-Satz, der sich realistisch anfühlt."
+    },
+    {
+      "id": "ki-23",
+      "category": "RESET",
+      "name": "Innere Erlaubnis",
+      "desc": "Hinterfrage ein starres inneres Muss.",
+      "prompt": "Frage mich nach einem Satz, der mit Ich muss beginnt. Untersuche mit mir, wann er hilfreich ist, welche Kosten er hat und welche Wahlmöglichkeiten bestehen. Hilf mir, eine glaubwürdige Alternative in meiner eigenen Sprache zu formulieren. Keine pauschalen positiven Behauptungen."
+    },
+    {
+      "id": "ki-24",
+      "category": "RESET",
+      "name": "Umgang mit Rückschlägen",
+      "desc": "Lerne aus einem schwierigen Verlauf ohne Selbstabwertung.",
+      "prompt": "Lass mich einen Rückschlag beschreiben. Frage nacheinander, was in meiner Kontrolle lag, was außerhalb lag und was ich beim nächsten Versuch anders machen kann. Formuliere ein bis zwei Lernpunkte und einen kleinen nächsten Schritt. Vermeide Schuldzuweisungen."
+    },
+    {
+      "id": "ki-25",
+      "category": "RESET",
+      "name": "Grenzen klar formulieren",
+      "desc": "Bereite ein respektvolles Nein oder eine Bitte vor.",
+      "prompt": "Frage mich nach der Situation, dem tatsächlichen Anliegen und der Grenze, die ich setzen möchte. Hilf mir, eine kurze, respektvolle Ich-Botschaft mit konkreter Bitte oder Grenze zu entwerfen. Gib mir zwei Tonvarianten. Berücksichtige Sicherheit und Freiwilligkeit."
+    },
+    {
+      "id": "ki-26",
+      "category": "ORIENTIERUNG",
+      "name": "Vision für die nächsten zwölf Monate",
+      "desc": "Entwickle ein positives, realistisches Zukunftsbild.",
+      "prompt": "Frage mich nacheinander nach den Lebensbereichen, die ich im nächsten Jahr bewusst gestalten möchte. Lass mich beschreiben, wie ein guter Alltag dort aussehen könnte. Verdichte meine Aussagen zu einem persönlichen Visionssatz und frage nach einem ersten machbaren Experiment."
+    },
+    {
+      "id": "ki-27",
+      "category": "ORIENTIERUNG",
+      "name": "Beziehung bewusst betrachten",
+      "desc": "Kläre Bedürfnisse, Wünsche und eigene Handlungsmöglichkeiten.",
+      "prompt": "Frage mich nach einer konkreten Beziehungssituation, meiner Wahrnehmung, meinen Bedürfnissen und meiner eigenen Handlungsmöglichkeit. Hilf mir, Beobachtungen von Interpretationen zu trennen. Formuliere auf Wunsch eine respektvolle Gesprächseröffnung. Keine Ferndiagnosen oder Spekulationen über die andere Person."
+    },
+    {
+      "id": "ki-28",
+      "category": "ORIENTIERUNG",
+      "name": "Potenzial entdecken",
+      "desc": "Erkunde Tätigkeiten, die dir liegen und Freude machen.",
+      "prompt": "Frage mich nach Tätigkeiten, die mir Freude machen, Fähigkeiten, die andere an mir schätzen, und Erfahrungen, auf die ich stolz bin. Sammle mögliche Themenfelder als Hypothesen und lass mich eines für ein kleines Experiment auswählen."
+    },
+    {
+      "id": "ki-29",
+      "category": "ORIENTIERUNG",
+      "name": "Jahresrückblick und Ausrichtung",
+      "desc": "Ziehe Bilanz und entscheide, was du mitnehmen willst.",
+      "prompt": "Stelle mir nacheinander fünf Fragen zu wichtigen Momenten, Lernerfahrungen, Beziehungen, Ressourcen und unerledigten Dingen. Fasse meine Antworten in drei Bereichen zusammen: bewahren, loslassen, neu ausprobieren. Lass mich einen Schwerpunkt für die kommende Zeit auswählen."
+    },
+    {
+      "id": "ki-7",
+      "category": "CONTENT",
+      "name": "30 Tage Content-Impulse",
+      "desc": "Plane einen abwechslungsreichen Redaktionsmonat.",
+      "prompt": "Frage mich nach Marke, Zielgruppe, Themen, Plattformen und verfügbarer Zeit. Erstelle einen 30-Tage-Plan mit Datum oder Tag, Thema, Format, Kernaussage und Ziel. Berücksichtige Wiederverwendung und realistische Pausen. Erfinde keine Kundenerfahrungen oder Zahlen."
+    },
+    {
+      "id": "ki-30",
+      "category": "CONTENT",
+      "name": "Eine Idee – mehrere Plattformen",
+      "desc": "Passe einen Gedanken an verschiedene Kanäle an.",
+      "prompt": "Bitte mich um die Kernaussage, Zielgruppe, Plattformen und gewünschte Tonalität. Erstelle je Plattform einen separaten Text mit passenden Absätzen, ggf. einer Überschrift, einem konkreten Handlungsaufruf und relevanten Hashtags. Bewahre die Botschaft, statt Inhalte nur mechanisch zu kürzen."
+    },
+    {
+      "id": "ki-31",
+      "category": "CONTENT",
+      "name": "Storytelling mit Wirkung",
+      "desc": "Erzähle eine eigene Erfahrung mit klarer Botschaft.",
+      "prompt": "Frage mich nach einer realen Erfahrung, dem Ausgangspunkt, dem Wendepunkt und meiner Erkenntnis. Schreibe daraus einen kurzen, natürlichen Beitrag. Erfinde keine persönlichen Erlebnisse oder Kundenstimmen. Biete zwei Einstiege und frage, welche Fassung sich authentisch anfühlt."
+    },
+    {
+      "id": "ki-32",
+      "category": "CONTENT",
+      "name": "Videoidee und Szenenplan",
+      "desc": "Entwickle ein kurzes Video mit nachvollziehbarem Aufbau.",
+      "prompt": "Frage nach Thema, Zielgruppe, gewünschter Dauer und Bildformat. Erstelle einen Szenenplan mit Zeitrahmen, Bildbeschreibung, optionalem Text und gesprochenen Worten. Halte die Aussage pro Szene klar und gut lesbar. Verwende nur eigene oder rechtmäßig nutzbare Assets."
+    },
+    {
+      "id": "ki-9",
+      "category": "BUSINESS",
+      "name": "Produktideen-Labor",
+      "desc": "Entwickle und bewerte digitale Angebote.",
+      "prompt": "Frage mich nach Fähigkeiten, Zielgruppe, vorhandenen Angeboten, Zeitbudget und Ressourcen. Entwickle fünf Produktideen. Vergleiche sie anhand Nutzen, Aufwand, Testbarkeit und vorhandener Nachfragehinweise. Markiere Vermutungen und schlage für eine Idee einen kleinen, kostengünstigen Test vor."
+    },
+    {
+      "id": "ki-33",
+      "category": "BUSINESS",
+      "name": "Angebot verständlich formulieren",
+      "desc": "Zeige klar, für wen ein Angebot gedacht ist und was es enthält.",
+      "prompt": "Bitte mich um Beschreibung, Zielgruppe, Leistungen, Format, Preis falls vorhanden und Grenzen meines Angebots. Erstelle eine verständliche Angebotsbeschreibung mit Nutzen, konkretem Umfang, Ablauf und nächsten Schritten. Erfinde keine Garantien, Referenzen oder Qualifikationen."
+    },
+    {
+      "id": "ki-34",
+      "category": "BUSINESS",
+      "name": "KI-Workflow planen",
+      "desc": "Finde Möglichkeiten, wiederkehrende Aufgaben einfacher zu bearbeiten.",
+      "prompt": "Frage mich nach einer wiederkehrenden Aufgabe, ihren einzelnen Schritten, verwendeten Werkzeugen und sensiblen Daten. Schlage einen einfachen Workflow mit menschlicher Kontrolle und Prüfschritten vor. Kennzeichne, was technisch noch eingerichtet werden muss. Empfehle keine Weitergabe vertraulicher Daten ohne passende Freigabe."
+    },
+    {
+      "id": "ki-35",
+      "category": "BUSINESS",
+      "name": "Kundenfeedback auswerten",
+      "desc": "Gewinne aus vorhandenen Rückmeldungen konkrete Verbesserungen.",
+      "prompt": "Bitte mich um anonymisierte Rückmeldungen und mein Ziel. Gruppiere die Aussagen nach Themen, häufigen Bedürfnissen, positiven Erfahrungen und Verbesserungspunkten. Trenne tatsächliche Aussagen von Interpretationen. Schlage drei priorisierte Verbesserungen vor, ohne fehlende Daten zu erfinden."
+    }
+  ]
+}
