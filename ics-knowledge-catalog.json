@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "revision": "2027-01-02.1",
+  "groups": [
+    {
+      "id": "alltagswissen",
+      "title": "Gesundheit, Natur & bewusster Alltag"
+    },
+    {
+      "id": "persoenlichkeit",
+      "title": "Persönlichkeit & Entwicklung"
+    },
+    {
+      "id": "nachschlagen",
+      "title": "Nachschlagen, Lesen & Hören"
+    }
+  ],
+  "items": [
+    {
+      "id": "wissen-gesundheit",
+      "group": "alltagswissen",
+      "topic": "Körper & Gesundheit",
+      "title": "Gesundheitsbewusst leben",
+      "description": "Bewegung, Schlaf, Erholung und bewusste Lebensgestaltung.",
+      "href": "ics-wissen.html?thema=gesundheit",
+      "newTab": true,
+      "label": "Wissensbereich öffnen ↗"
+    },
+    {
+      "id": "wissen-ernaehrung",
+      "group": "alltagswissen",
+      "topic": "Ernährung & Genuss",
+      "title": "Lebensmittel verstehen",
+      "description": "Vielfalt, saisonale Lebensmittel und bewusster Genuss statt einzelner Wundermittel.",
+      "href": "ics-wissen.html?thema=ernaehrung",
+      "newTab": true,
+      "label": "Wissensbereich öffnen ↗"
+    },
+    {
+      "id": "wissen-kraeuter",
+      "group": "alltagswissen",
+      "topic": "Natur & Kräuter",
+      "title": "Pflanzen kennenlernen",
+      "description": "Pflanzenkunde, traditionelle Anwendungen und deren wissenschaftliche Einordnung.",
+      "href": "ics-wissen.html?thema=kraeuter",
+      "newTab": true,
+      "label": "Wissensbereich öffnen ↗"
+    },
+    {
+      "id": "wissen-haltbarkeit",
+      "group": "alltagswissen",
+      "topic": "Haltbarkeit & Nachhaltigkeit",
+      "title": "Lebensmittel bewusst aufbewahren",
+      "description": "Lagerung, Einfrieren, Trocknen und Einkochen – mit Blick auf Lebensmittelsicherheit.",
+      "href": "ics-wissen.html?thema=haltbarkeit",
+      "newTab": true,
+      "label": "Wissensbereich öffnen ↗"
+    },
+    {
+      "id": "wissen-vorrat",
+      "group": "alltagswissen",
+      "topic": "Vorrat & Alltag",
+      "title": "Gut vorbereitet sein",
+      "description": "Lebensmittelvorräte passend zum eigenen Haushalt planen und regelmäßig überprüfen.",
+      "href": "ics-wissen.html?thema=vorrat",
+      "newTab": true,
+      "label": "Wissensbereich öffnen ↗"
+    },
+    {
+      "id": "wissen-bewusstsein",
+      "group": "alltagswissen",
+      "topic": "Bewusstsein & Entwicklung",
+      "title": "Wissen in Erfahrung verwandeln",
+      "description": "Selbstreflexion, Werte, Emotionen und persönliche Veränderung.",
+      "href": "ics-wissen.html?thema=bewusstsein",
+      "newTab": true,
+      "label": "Wissensbereich öffnen ↗"
+    },
+    {
+      "id": "wissen-human-design",
+      "group": "persoenlichkeit",
+      "topic": "PERSÖNLICHKEIT",
+      "title": "Human Design",
+      "description": "Verstehe deine energetische Grundstruktur, deine Entscheidungsweise und wie du natürlicher mit deiner eigenen Energie umgehen kannst.",
+      "href": "human-design.html",
+      "newTab": false,
+      "label": "Wissensbereich öffnen →"
+    },
+    {
+      "id": "wissen-beziehung",
+      "group": "persoenlichkeit",
+      "topic": "BEZIEHUNG",
+      "title": "Familie & Beziehung",
+      "description": "Erkenne Dynamiken zwischen Nähe, Bedürfnissen, Grenzen und wiederkehrenden Beziehungsmustern.",
+      "href": "familie-beziehung.html",
+      "newTab": false,
+      "label": "Wissensbereich öffnen →"
+    },
+    {
+      "id": "wissen-lebensaufgabe",
+      "group": "persoenlichkeit",
+      "topic": "ORIENTIERUNG",
+      "title": "Lebensaufgabe & Potenzial",
+      "description": "Fragen nach Richtung, Sinn und persönlicher Entfaltung aus verschiedenen Perspektiven betrachten.",
+      "href": "lebensaufgabe-potenzial.html",
+      "newTab": false,
+      "label": "Wissensbereich öffnen →"
+    },
+    {
+      "id": "wissen-numerologie",
+      "group": "persoenlichkeit",
+      "topic": "ZAHLEN & ZYKLEN",
+      "title": "Numerologie",
+      "description": "Zahlen als Reflexionsraum für Lebensphasen, Themen und wiederkehrende Entwicklungsimpulse entdecken.",
+      "href": null,
+      "newTab": false,
+      "label": "Im Aufbau"
+    },
+    {
+      "id": "wissen-astrologie",
+      "group": "persoenlichkeit",
+      "topic": "ZYKLEN & ZEITQUALITÄTEN",
+      "title": "Astrologie",
+      "description": "Astrologische Perspektiven als ergänzenden Blick auf Entwicklung, Lebensphasen und innere Themen nutzen.",
+      "href": "astrologie.html",
+      "newTab": false,
+      "label": "Wissensbereich öffnen →"
+    },
+    {
+      "id": "wissen-ki",
+      "group": "persoenlichkeit",
+      "topic": "DIGITALE SYSTEME",
+      "title": "KI & Systeme",
+      "description": "Entdecke mit der ICS Prompt World nutzbare KI-Impulse für Reflexion, Alltag, Kreativität und Business.",
+      "href": "prompt-world.html",
+      "newTab": false,
+      "label": "Prompt World öffnen →"
+    },
+    {
+      "id": "wissen-nachschlagewerk",
+      "group": "nachschlagen",
+      "topic": "Körpersignale",
+      "title": "ICS Nachschlagewerk",
+      "description": "Körperliche Signale, Emotionen, Muster und Beziehungen im bestehenden ICS-Nachschlagewerk erkunden.",
+      "href": "nachschlagewerk-test.html",
+      "newTab": false,
+      "label": "Nachschlagewerk öffnen →"
+    },
+    {
+      "id": "wissen-buecher",
+      "group": "nachschlagen",
+      "topic": "Bücher & digitale Begleiter",
+      "title": "Lesen & vertiefen",
+      "description": "Entdecke bereits vorhandene ICS Bücher, digitale Begleiter und weitere Angebote.",
+      "href": "produkte.html",
+      "newTab": false,
+      "label": "Bücher entdecken →"
+    },
+    {
+      "id": "wissen-hoerwelt",
+      "group": "nachschlagen",
+      "topic": "Hören & Lernen",
+      "title": "ICS Hörwelt",
+      "description": "Vorträge, Hörinspirationen und Meditationen aus dem bestehenden Angebot entdecken.",
+      "href": "hoeren-lernen.html",
+      "newTab": false,
+      "label": "Hörwelt öffnen →"
+    }
+  ]
+}
